@@ -1,0 +1,39 @@
+/* Monochrome palette: available from the existing Warm Slate theme option. */
+:root[data-theme='slate'] {
+  --bg: #f2f2f2 !important;
+  --surface: #fff !important;
+  --surface-soft: #f8f8f8 !important;
+  --sidebar: #fff !important;
+  --text: #111 !important;
+  --muted: #666 !important;
+  --line: #dedede !important;
+  --accent: #111 !important;
+  --accent-dark: #000 !important;
+  --accent-soft: #ededed !important;
+  color-scheme: light;
+  filter: grayscale(1);
+}
+
+/* Keep interactive states crisp and legible in the monochrome theme. */
+:root[data-theme='slate'] .button-primary,
+:root[data-theme='slate'] .brand-mark,
+:root[data-theme='slate'] .avatar-dark {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+:root[data-theme='slate'] .nav-item.active,
+:root[data-theme='slate'] .theme-menu button:hover {
+  background: #eee !important;
+  color: #111 !important;
+}
+
+/* Give the palette a clear name in the theme picker without changing its stored ID. */
+:root[data-theme='slate'] .theme-menu button:nth-of-type(3) {
+  font-size: 0;
+}
+
+:root[data-theme='slate'] .theme-menu button:nth-of-type(3)::after {
+  content: 'Black & white';
+  font-size: 13px;
+}
