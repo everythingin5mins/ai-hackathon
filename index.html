@@ -7,9 +7,17 @@
     <meta name="description" content="A simple, flexible people operations workspace." />
     <link rel="stylesheet" href="/src/monochrome-theme.css" />
     <title>Peoplepace — HR workspace</title>
+    <style>
+      .presentation-launch { position: fixed; z-index: 20; right: 22px; bottom: 20px; display: inline-flex; align-items: center; gap: 8px; padding: 11px 15px; border: 1px solid #dfe5dc; border-radius: 999px; background: #fff; color: #27302a; box-shadow: 0 5px 20px #18251c1a; font: 600 12px/1.2 'DM Sans', sans-serif; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+      .presentation-launch:hover { transform: translateY(-2px); box-shadow: 0 8px 24px #18251c2a; }
+      .presentation-launch:focus-visible { outline: 3px solid #71806d; outline-offset: 3px; }
+      @media (max-width: 480px) { .presentation-launch { right: 12px; bottom: 12px; } }
+      @media (prefers-reduced-motion: reduce) { .presentation-launch { transition: none; } }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+    <a class="presentation-launch" href="/presentation.html" aria-label="Open the Peoplepace product story presentation">Product story <span aria-hidden="true">↗</span></a>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
