@@ -1,0 +1,10 @@
+.career-access { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; padding: 14px 16px; }
+.career-access-copy { display: flex; align-items: center; gap: 10px; }
+.career-access-icon { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: var(--accent-soft); color: var(--accent-dark); }
+.career-access-copy strong { display: block; font-size: 12px; }.career-access-copy p { margin: 3px 0 0; color: var(--muted); font-size: 11px; }
+.career-access-switch { display: flex; gap: 6px; padding: 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); }
+.career-access-switch button { min-height: 34px; display: inline-flex; align-items: center; gap: 7px; border: 0; border-radius: 7px; background: transparent; padding: 0 11px; color: var(--muted); }
+.career-access-switch button.selected { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+.career-own-profile { display: grid; gap: 3px; }.career-own-profile strong { font-size: 13px; }.career-own-profile small { color: var(--muted); }
+.career-controls:has(.career-own-profile) { grid-template-columns: minmax(180px, 1fr) minmax(200px, 1fr) auto; }
+@media (max-width: 900px) { .career-access { grid-template-columns: 1fr; }.career-controls:has(.career-own-profile) { grid-template-columns: 1fr; } }
