@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f5f1" />
+    <meta name="description" content="A five-slide overview of the Peoplepace HR demo and career pathways use case." />
+    <title>Peoplepace — Demo story</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #242824;
+        background: #f3f5f1;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        --ink: #242824;
+        --muted: #687168;
+        --line: #e2e8df;
+        --accent: #53694f;
+        --accent-soft: #edf2e9;
+        --surface: #fff;
+      }
+
+      * { box-sizing: border-box; }
+      body { min-width: 320px; min-height: 100vh; margin: 0; }
+      button, a { font: inherit; }
+      a { color: inherit; }
+      button:focus-visible, a:focus-visible {
+        outline: 3px solid #879a7d;
+        outline-offset: 3px;
+      }
+
+      .deck { width: min(1120px, 100%); min-height: 100vh; margin: 0 auto; padding: 22px 34px 20px; display: grid; grid-template-rows: auto 1fr auto; gap: 18px; }
+      .topbar, .controls, .brand, .control-group { display: flex; align-items: center; }
+      .topbar, .controls { justify-content: space-between; gap: 16px; }
+      .brand { gap: 10px; text-decoration: none; font-weight: 750; letter-spacing: -.03em; }
+      .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; color: #fff; background: var(--accent); font-size: 19px; }
+      .top-label, .eyebrow { color: var(--muted); font-size: 10px; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+      .top-label { margin-left: 19px; padding-left: 19px; border-left: 1px solid var(--line); }
+      .back-link { color: var(--accent); font-size: 12px; font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+      .stage { display: grid; align-items: center; }
+      .slide { min-height: 570px; padding: clamp(26px, 5vw, 58px); border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: 0 18px 55px rgba(37, 46, 34, .06); }
+      .slide[hidden] { display: none; }
+      .slide h1, .slide h2, .slide h3, .slide p { margin-top: 0; }
+      .slide h1 { max-width: 760px; margin-bottom: 18px; font-size: clamp(34px, 5.3vw, 62px); line-height: 1.02; letter-spacing: -.055em; }
+      .slide h2 { margin-bottom: 12px; font-size: clamp(28px, 4vw, 43px); line-height: 1.08; letter-spacing: -.045em; }
+      .slide h3 { margin-bottom: 7px; font-size: 16px; letter-spacing: -.02em; }
+      .lead { max-width: 780px; color: #545e54; font-size: clamp(16px, 2vw, 20px); line-height: 1.55; }
+      .body-copy { color: var(--muted); font-size: 14px; line-height: 1.65; }
+      .accent-text { color: var(--accent); }
+      .title-row { max-width: 800px; margin-bottom: 30px; }
+
+      .cover-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(250px, .75fr); gap: 42px; align-items: end; }
+      .brief-card { padding: 23px; border-radius: 14px; background: var(--accent-soft); }
+      .brief-card h3 { margin-top: 13px; }
+      .brief-card p { margin-bottom: 0; color: #4f5d4c; font-size: 13px; line-height: 1.65; }
+      .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+      .tag { padding: 7px 10px; border: 1px solid var(--line); border-radius: 20px; color: #53604f; background: #fff; font-size: 11px; font-weight: 600; }
+
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 22px; }
+      .step-card, .info-card, .skill-card { padding: 20px; border: 1px solid var(--line); border-radius: 13px; background: #fff; }
+      .step-number { width: 29px; height: 29px; margin-bottom: 22px; display: grid; place-items: center; border-radius: 50%; color: var(--accent); background: var(--accent-soft); font-size: 12px; font-weight: 750; }
+      .step-card p, .info-card p, .skill-card p { margin-bottom: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+      .workflow-result { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 19px; border-radius: 12px; background: #f7f8f6; }
+      .workflow-result p { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+      .score { color: var(--accent); font-size: 25px; font-weight: 800; letter-spacing: -.04em; }
+      .score small { display: block; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .04em; text-align: right; }
+      .module-line { margin-top: 17px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+      .module-line strong { color: var(--ink); }
+
+      .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 22px 0 18px; }
+      .skill-card { min-height: 74px; display: flex; align-items: center; gap: 10px; padding: 14px; color: #3c493a; font-size: 12px; font-weight: 650; }
+      .skill-dot { width: 8px; height: 8px; flex: none; border-radius: 50%; background: #7e9276; }
+      .note { padding: 15px 17px; border-left: 3px solid #84977c; background: #f7f8f6; color: var(--muted); font-size: 12px; line-height: 1.6; }
+
+      .architecture { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: stretch; margin: 22px 0 15px; }
+      .architecture .info-card { position: relative; }
+      .architecture .info-card:not(:last-child)::after { content: "→"; position: absolute; top: 50%; right: -17px; z-index: 1; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; color: var(--accent); background: #fff; font-weight: 700; }
+      .layer-label { display: block; margin-bottom: 13px; color: var(--accent); font-size: 9px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+      .tech-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+      .tech-pill { padding: 7px 10px; border-radius: 6px; color: #465444; background: var(--accent-soft); font-size: 11px; font-weight: 650; }
+      .architecture-note { color: var(--muted); font-size: 11px; line-height: 1.6; }
+
+      .benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin: 20px 0; }
+      .benefit-card { padding: 18px; border: 1px solid var(--line); border-radius: 12px; }
+      .benefit-card h3 { display: flex; align-items: center; gap: 8px; }
+      .benefit-card ul { margin: 11px 0 0; padding-left: 18px; color: #596259; font-size: 12px; line-height: 1.75; }
+      .ai-callout { padding: 17px 19px; border-radius: 12px; background: var(--accent-soft); }
+      .ai-callout p { margin: 6px 0 0; color: #4f5d4c; font-size: 12px; line-height: 1.6; }
+
+      .controls { min-height: 44px; }
+      .control-group { gap: 8px; }
+      .arrow-button, .dot-button { min-width: 38px; min-height: 38px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: #fff; cursor: pointer; }
+      .arrow-button:hover:not(:disabled), .dot-button:hover { border-color: #aab9a4; background: #f8faf6; }
+      .arrow-button:disabled { color: #a9afa7; cursor: not-allowed; }
+      .dots { display: flex; gap: 5px; }
+      .dot-button { min-width: 32px; min-height: 32px; border-color: transparent; background: transparent; color: var(--muted); font-size: 11px; }
+      .dot-button[aria-current="step"] { border-color: var(--line); color: var(--accent); background: var(--accent-soft); font-weight: 750; }
+      .counter { min-width: 57px; color: var(--muted); font-size: 11px; text-align: right; }
+      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+      @media (max-width: 720px) {
+        .deck { padding: 15px; gap: 14px; }
+        .top-label { display: none; }
+        .slide { min-height: 0; padding: 25px 20px; border-radius: 15px; }
+        .cover-layout, .steps, .architecture, .benefits { grid-template-columns: 1fr; }
+        .cover-layout { gap: 20px; }
+        .brief-card { padding: 18px; }
+        .step-number { margin-bottom: 12px; }
+        .skills-grid { grid-template-columns: repeat(2, 1fr); }
+        .architecture .info-card:not(:last-child)::after { content: "↓"; top: auto; right: 50%; bottom: -18px; transform: translateX(50%); }
+      }
+      @media (max-width: 420px) {
+        .brand { font-size: 14px; }
+        .back-link { font-size: 11px; }
+        .skills-grid { grid-template-columns: 1fr 1fr; }
+        .control-group { gap: 4px; }
+        .arrow-button { min-width: 35px; min-height: 35px; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .slide:not([hidden]) { animation: arrive .18s ease-out; }
+        @keyframes arrive { from { opacity: .7; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="deck">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">p</span><span>peoplepace</span><span class="top-label">Demo story · Use case 04</span></div>
+        <a class="back-link" href="/">Back to workspace</a>
+      </header>
+
+      <main class="stage" id="presentation">
+        <section class="slide" role="group" aria-roledescription="slide" aria-label="Slide 1 of 5">
+          <div class="cover-layout">
+            <div>
+              <p class="eyebrow">Dynamic personalized career pathways</p>
+              <h1>A clearer path for <span class="accent-text">career growth.</span></h1>
+              <p class="lead">Peoplepace turns a scattered career-development challenge into a practical starting point for exploring roles, skills and learning.</p>
+              <div class="tag-row"><span class="tag">Associate-led exploration</span><span class="tag">Actionable skill gaps</span><span class="tag">Human-guided decisions</span></div>
+            </div>
+            <aside class="brief-card">
+              <span class="eyebrow">The use case</span>
+              <h3>Make career options easier to see.</h3>
+              <p>The brief describes career information spread across systems, generic guidance and manual reporting. Associates need relevant next steps; HR needs a clearer basis for development conversations.</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="slide" role="group" aria-roledescription="slide" aria-label="Slide 2 of 5" hidden>
+          <div class="title-row">
+            <p class="eyebrow">The experience</p>
+            <h2>Explore a role. See what could help next.</h2>
+            <p class="body-copy">The career pathway workflow uses a fictional associate profile to make the development conversation concrete.</p>
+          </div>
+          <div class="steps">
+            <article class="step-card"><span class="step-number">1</span><h3>Choose a starting point</h3><p>Select an associate and a target role from the demo profiles and role catalog.</p></article>
+            <article class="step-card"><span class="step-number">2</span><h3>Compare skill profiles</h3><p>Review an explainable skill-match percentage and see which role requirements are ready or need growth.</p></article>
+            <article class="step-card"><span class="step-number">3</span><h3>Plan a conversation</h3><p>Use suggested learning and example milestones as discussion prompts—not a promise or employment decision.</p></article>
+          </div>
+          <div class="workflow-result"><div><span class="eyebrow">Seeded fictional example</span><p>Candice Wu · Frontend Developer exploring Engineering Manager</p></div><div class="score">61%<small>skill match</small></div></div>
+          <p class="module-line"><strong>Other demo workflows:</strong> People directory · Time-off approvals · Onboarding checklist · Team overview</p>
+        </section>
+
+        <section class="slide" role="group" aria-roledescription="slide" aria-label="Slide 3 of 5" hidden>
+          <div class="title-row">
+            <p class="eyebrow">Skills added to the repository</p>
+            <h2>Reusable Copilot guidance for building the app.</h2>
+            <p class="body-copy">The repo includes focused skill guides that help keep product, UX and engineering work consistent as HR modules evolve.</p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-card"><span class="skill-dot"></span>UX Designer</div>
+            <div class="skill-card"><span class="skill-dot"></span>Rapid Demo</div>
+            <div class="skill-card"><span class="skill-dot"></span>Solution Architect</div>
+            <div class="skill-card"><span class="skill-dot"></span>Add HR Module</div>
+            <div class="skill-card"><span class="skill-dot"></span>Update Module</div>
+            <div class="skill-card"><span class="skill-dot"></span>AI/RAG Integration</div>
+            <div class="skill-card"><span class="skill-dot"></span>Demo Presenter</div>
+            <div class="skill-card"><span class="skill-dot"></span>Clean Code</div>
+          </div>
+          <div class="note">These are developer-facing Copilot skill guides stored in the repository—not runtime app features. Their presence does not imply that every guide was used to author every part of the current implementation.</div>
+        </section>
+
+        <section class="slide" role="group" aria-roledescription="slide" aria-label="Slide 4 of 5" hidden>
+          <div class="title-row">
+            <p class="eyebrow">Architecture & technology</p>
+            <h2>A small, demo-friendly web stack.</h2>
+            <p class="body-copy">The pathway experience is implemented end to end across a browser UI and a lightweight API.</p>
+          </div>
+          <div class="architecture">
+            <article class="info-card"><span class="layer-label">Experience</span><h3>React + TypeScript</h3><p>Vite-powered responsive workspace with career selectors, skill-gap visuals, learning ideas and clear demo states.</p></article>
+            <article class="info-card"><span class="layer-label">API</span><h3>Node.js + Express</h3><p>Serves fictional people and role data; calculates skill comparisons and exposes the optional summary-generation adapter.</p></article>
+            <article class="info-card"><span class="layer-label">Demo data</span><h3>In-memory fixtures</h3><p>Seeded sample profiles and roles keep the happy path ready without database or external-system setup.</p></article>
+          </div>
+          <div class="tech-strip"><span class="tech-pill">React</span><span class="tech-pill">TypeScript</span><span class="tech-pill">Vite</span><span class="tech-pill">Express</span><span class="tech-pill">CSS</span></div>
+          <p class="architecture-note">No live Xcelerate, Career Connect or LMS integration is implemented. Demo data resets when the API restarts; authentication, persistence, audit trails and export are not part of this prototype.</p>
+        </section>
+
+        <section class="slide" role="group" aria-roledescription="slide" aria-label="Slide 5 of 5" hidden>
+          <div class="title-row">
+            <p class="eyebrow">AI, value & responsible use</p>
+            <h2>AI can explain the picture. People guide the path.</h2>
+            <p class="body-copy">In the current app, role matching and scores are deterministic. AI is an optional language layer for turning the comparison into a readable summary.</p>
+          </div>
+          <div class="ai-callout"><span class="eyebrow">What the model adds</span><p>When a custom Lite LLM endpoint is configured, it can generate the career-pathway explanation from the selected role, skill gaps and learning ideas. Without it, the app uses a built-in demo summary. The model does not calculate the match score.</p></div>
+          <div class="benefits">
+            <article class="benefit-card"><h3>For employees</h3><ul><li>See skills to build toward a role of interest.</li><li>Get learning ideas to discuss and tailor.</li><li>Explore options without presenting a promotion decision.</li></ul></article>
+            <article class="benefit-card"><h3>For HR</h3><ul><li>Use a consistent starting point for growth conversations.</li><li>Surface sample skill gaps and potential learning focus areas.</li><li>Potentially reduce manual synthesis once real data sources are connected.</li></ul></article>
+          </div>
+          <p class="architecture-note">These are intended benefits, not measured outcomes. The use-case brief calls for privacy, consent, role-based access, data synchronization and audit trails; this demo does not implement those controls or integrations.</p>
+        </section>
+      </main>
+
+      <footer class="controls" aria-label="Presentation controls">
+        <div class="control-group">
+          <button class="arrow-button" id="previous" type="button" aria-label="Previous slide" disabled>←</button>
+          <button class="arrow-button" id="next" type="button" aria-label="Next slide">→</button>
+          <span class="counter" id="counter" aria-hidden="true">1 / 5</span>
+        </div>
+        <nav class="control-group dots" aria-label="Choose a slide">
+          <button class="dot-button" type="button" aria-label="Go to slide 1" aria-current="step">1</button>
+          <button class="dot-button" type="button" aria-label="Go to slide 2">2</button>
+          <button class="dot-button" type="button" aria-label="Go to slide 3">3</button>
+          <button class="dot-button" type="button" aria-label="Go to slide 4">4</button>
+          <button class="dot-button" type="button" aria-label="Go to slide 5">5</button>
+        </nav>
+        <span class="sr-only" id="announcement" aria-live="polite">Slide 1 of 5: Dynamic personalized career pathways</span>
+      </footer>
+    </div>
+    <script>
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const dots = Array.from(document.querySelectorAll('.dot-button'));
+      const previous = document.getElementById('previous');
+      const next = document.getElementById('next');
+      const counter = document.getElementById('counter');
+      const announcement = document.getElementById('announcement');
+      let current = 0;
+
+      function showSlide(index) {
+        current = Math.max(0, Math.min(slides.length - 1, index));
+        slides.forEach((slide, position) => {
+          slide.hidden = position !== current;
+          slide.setAttribute('aria-label', `Slide ${position + 1} of ${slides.length}`);
+        });
+        dots.forEach((dot, position) => {
+          if (position === current) dot.setAttribute('aria-current', 'step');
+          else dot.removeAttribute('aria-current');
+        });
+        previous.disabled = current === 0;
+        next.disabled = current === slides.length - 1;
+        counter.textContent = `${current + 1} / ${slides.length}`;
+        announcement.textContent = `Slide ${current + 1} of ${slides.length}: ${slides[current].querySelector('h1, h2').textContent}`;
+        document.title = `${slides[current].querySelector('h1, h2').textContent} — Peoplepace`;
+      }
+
+      previous.addEventListener('click', () => showSlide(current - 1));
+      next.addEventListener('click', () => showSlide(current + 1));
+      dots.forEach((dot, index) => dot.addEventListener('click', () => showSlide(index)));
+      document.addEventListener('keydown', (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey) return;
+        if (event.key === 'ArrowLeft') { event.preventDefault(); showSlide(current - 1); }
+        if (event.key === 'ArrowRight') { event.preventDefault(); showSlide(current + 1); }
+        if (event.key === 'Home') { event.preventDefault(); showSlide(0); }
+        if (event.key === 'End') { event.preventDefault(); showSlide(slides.length - 1); }
+      });
+    </script>
+  </body>
+</html>
