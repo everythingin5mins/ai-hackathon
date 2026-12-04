@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, BookOpen, Check, Sparkles } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Sparkles, Users } from 'lucide-react';
 import './career.css';
 
 type Employee = { id: number; name: string; role: string; department: string; initials: string };
