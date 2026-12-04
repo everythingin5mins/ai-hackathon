@@ -1,0 +1,201 @@
+﻿Associate_id,Associate_name,domain,account,manager_id,manager_name,current_role,grade,experience_years
+AST-0001,Meera Menon,CBG,MNS,MGR-CBG-01-01,Diya Rao,Business Analyst,C1 Y,0.6
+AST-0002,Vivaan Reddy,CBG,MNS,MGR-CBG-01-01,Diya Rao,Data Analyst,C1,3.3
+AST-0003,Ira Verma,CBG,MNS,MGR-CBG-01-01,Diya Rao,Data Analyst,C2,4.2
+AST-0004,Neil Nair,CBG,MNS,MGR-CBG-01-01,Diya Rao,QA Engineer,C3A,10.2
+AST-0005,Pooja Malhotra,CBG,MNS,MGR-CBG-01-01,Diya Rao,Business Analyst,C4,13.3
+AST-0006,Aarav Mehta,CBG,MNS,MGR-CBG-01-01,Diya Rao,Data Analyst,C5,19.8
+AST-0007,Meera Bose,CBG,MNS,MGR-CBG-01-01,Diya Rao,QA Engineer,C1 Y,0.1
+AST-0008,Vivaan Kapoor,CBG,MNS,MGR-CBG-01-01,Diya Rao,Project Coordinator,C1,2.0
+AST-0009,Ira Chopra,CBG,MNS,MGR-CBG-01-01,Diya Rao,Software Engineer,C2,6.0
+AST-0010,Neil Khan,CBG,MNS,MGR-CBG-01-01,Diya Rao,Project Coordinator,C3A,7.3
+AST-0011,Pooja Patel,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Project Coordinator,C4,12.8
+AST-0012,Aarav Joshi,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Software Engineer,C5,17.4
+AST-0013,Meera Iyer,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Cloud Engineer,C1 Y,0.8
+AST-0014,Vivaan Pillai,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Business Analyst,C1,3.7
+AST-0015,Ira Gupta,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Business Analyst,C2,6.7
+AST-0016,Neil Singh,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Data Analyst,C3A,10.4
+AST-0017,Pooja Rao,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Project Coordinator,C4,11.2
+AST-0018,Aarav Kulkarni,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Cloud Engineer,C5,17.1
+AST-0019,Meera Das,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Software Engineer,C1 Y,0.7
+AST-0020,Vivaan Sharma,CBG,MNS,MGR-CBG-01-02,Kabir Pillai,Business Analyst,C1,3.7
+AST-0021,Ira Menon,CBG,MNS,MGR-CBG-01-03,Sana Patel,Data Analyst,C2,5.4
+AST-0022,Neil Reddy,CBG,MNS,MGR-CBG-01-03,Sana Patel,QA Engineer,C3A,10.3
+AST-0023,Pooja Verma,CBG,MNS,MGR-CBG-01-03,Sana Patel,Data Analyst,C4,13.5
+AST-0024,Aarav Nair,CBG,MNS,MGR-CBG-01-03,Sana Patel,Software Engineer,C5,20.0
+AST-0025,Meera Malhotra,CBG,MNS,MGR-CBG-01-03,Sana Patel,Software Engineer,C1 Y,0.6
+AST-0026,Vivaan Mehta,CBG,MNS,MGR-CBG-01-03,Sana Patel,QA Engineer,C1,2.9
+AST-0027,Ira Bose,CBG,MNS,MGR-CBG-01-03,Sana Patel,Software Engineer,C2,5.1
+AST-0028,Neil Kapoor,CBG,MNS,MGR-CBG-01-03,Sana Patel,Cloud Engineer,C3A,8.8
+AST-0029,Pooja Chopra,CBG,MNS,MGR-CBG-01-03,Sana Patel,Business Analyst,C4,11.6
+AST-0030,Aarav Khan,CBG,MNS,MGR-CBG-01-03,Sana Patel,Project Coordinator,C5,15.0
+AST-0031,Meera Patel,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,QA Engineer,C1 Y,0.0
+AST-0032,Vivaan Joshi,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,QA Engineer,C1,3.8
+AST-0033,Ira Iyer,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Data Analyst,C2,5.8
+AST-0034,Neil Pillai,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,QA Engineer,C3A,8.4
+AST-0035,Pooja Gupta,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Software Engineer,C4,13.2
+AST-0036,Aarav Singh,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Data Analyst,C5,18.5
+AST-0037,Meera Rao,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Data Analyst,C1 Y,0.6
+AST-0038,Vivaan Kulkarni,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Software Engineer,C1,1.2
+AST-0039,Ira Das,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Cloud Engineer,C2,5.4
+AST-0040,Neil Sharma,CBG,MNS,MGR-CBG-01-04,Karan Kapoor,Cloud Engineer,C3A,8.9
+AST-0041,Pooja Menon,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Cloud Engineer,C4,11.2
+AST-0042,Aarav Reddy,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,QA Engineer,C5,15.9
+AST-0043,Meera Verma,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Data Analyst,C1 Y,0.1
+AST-0044,Vivaan Nair,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Data Analyst,C1,3.7
+AST-0045,Ira Malhotra,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Project Coordinator,C2,6.5
+AST-0046,Neil Mehta,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Data Analyst,C3A,8.0
+AST-0047,Pooja Bose,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Cloud Engineer,C4,11.3
+AST-0048,Aarav Kapoor,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Data Analyst,C5,16.0
+AST-0049,Meera Chopra,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Data Analyst,C1 Y,0.4
+AST-0050,Vivaan Khan,CBG,MNS,MGR-CBG-01-05,Ira Malhotra,Cloud Engineer,C1,1.6
+AST-0051,Ira Patel,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Cloud Engineer,C2,4.3
+AST-0052,Neil Joshi,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Project Coordinator,C3A,8.2
+AST-0053,Pooja Iyer,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Cloud Engineer,C4,12.6
+AST-0054,Aarav Pillai,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Project Coordinator,C5,15.5
+AST-0055,Meera Gupta,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Project Coordinator,C1 Y,0.5
+AST-0056,Vivaan Singh,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Project Coordinator,C1,2.8
+AST-0057,Ira Rao,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Project Coordinator,C2,5.6
+AST-0058,Neil Kulkarni,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Cloud Engineer,C3A,10.9
+AST-0059,Pooja Das,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Software Engineer,C4,11.5
+AST-0060,Aarav Sharma,CBG,Home Depot,MGR-CBG-02-01,Dev Reddy,Cloud Engineer,C5,15.8
+AST-0061,Meera Menon,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Cloud Engineer,C1 Y,0.9
+AST-0062,Vivaan Reddy,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Data Analyst,C1,3.4
+AST-0063,Ira Verma,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Business Analyst,C2,5.8
+AST-0064,Neil Nair,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Cloud Engineer,C3A,8.4
+AST-0065,Pooja Malhotra,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Project Coordinator,C4,13.8
+AST-0066,Aarav Mehta,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Cloud Engineer,C5,18.8
+AST-0067,Meera Bose,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Cloud Engineer,C1 Y,0.4
+AST-0068,Vivaan Kapoor,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Business Analyst,C1,1.7
+AST-0069,Ira Chopra,CBG,Home Depot,MGR-CBG-02-02,Tara Das,Software Engineer,C2,5.7
+AST-0070,Neil Khan,CBG,Home Depot,MGR-CBG-02-02,Tara Das,QA Engineer,C3A,9.2
+AST-0071,Pooja Patel,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Project Coordinator,C4,12.1
+AST-0072,Aarav Joshi,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Business Analyst,C5,17.7
+AST-0073,Meera Iyer,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Business Analyst,C1 Y,0.5
+AST-0074,Vivaan Pillai,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Data Analyst,C1,2.5
+AST-0075,Ira Gupta,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Software Engineer,C2,6.3
+AST-0076,Neil Singh,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Project Coordinator,C3A,8.4
+AST-0077,Pooja Rao,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Cloud Engineer,C4,12.8
+AST-0078,Aarav Kulkarni,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Project Coordinator,C5,18.3
+AST-0079,Meera Das,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,QA Engineer,C1 Y,0.7
+AST-0080,Vivaan Sharma,CBG,Home Depot,MGR-CBG-02-03,Varun Singh,Project Coordinator,C1,1.8
+AST-0081,Ira Menon,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Business Analyst,C2,6.7
+AST-0082,Neil Reddy,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Business Analyst,C3A,8.2
+AST-0083,Pooja Verma,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Software Engineer,C4,13.3
+AST-0084,Aarav Nair,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Cloud Engineer,C5,16.3
+AST-0085,Meera Malhotra,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Data Analyst,C1 Y,0.1
+AST-0086,Vivaan Mehta,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Business Analyst,C1,4.0
+AST-0087,Ira Bose,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Cloud Engineer,C2,5.6
+AST-0088,Neil Kapoor,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Cloud Engineer,C3A,8.8
+AST-0089,Pooja Chopra,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Data Analyst,C4,13.7
+AST-0090,Aarav Khan,CBG,Home Depot,MGR-CBG-02-04,Ishita Iyer,Project Coordinator,C5,19.8
+AST-0091,Meera Patel,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Data Analyst,C1 Y,0.2
+AST-0092,Vivaan Joshi,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Software Engineer,C1,3.3
+AST-0093,Ira Iyer,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Cloud Engineer,C2,5.4
+AST-0094,Neil Pillai,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Cloud Engineer,C3A,10.7
+AST-0095,Pooja Gupta,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Data Analyst,C4,12.4
+AST-0096,Aarav Singh,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Cloud Engineer,C5,15.5
+AST-0097,Meera Rao,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Cloud Engineer,C1 Y,0.3
+AST-0098,Vivaan Kulkarni,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Project Coordinator,C1,1.3
+AST-0099,Ira Das,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,Project Coordinator,C2,5.7
+AST-0100,Neil Sharma,CBG,Home Depot,MGR-CBG-02-05,Aarav Khan,QA Engineer,C3A,9.9
+AST-0101,Pooja Menon,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Data Analyst,C4,13.9
+AST-0102,Aarav Reddy,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Data Analyst,C5,17.8
+AST-0103,Meera Verma,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,QA Engineer,C1 Y,0.2
+AST-0104,Vivaan Nair,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Business Analyst,C1,2.2
+AST-0105,Ira Malhotra,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,QA Engineer,C2,5.6
+AST-0106,Neil Mehta,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Data Analyst,C3A,8.5
+AST-0107,Pooja Bose,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Risk Analyst,C4,12.6
+AST-0108,Aarav Kapoor,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Risk Analyst,C5,16.6
+AST-0109,Meera Chopra,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,Risk Analyst,C1 Y,0.5
+AST-0110,Vivaan Khan,BFSI,US Bank,MGR-BFSI-01-01,Diya Bose,QA Engineer,C1,3.4
+AST-0111,Ira Patel,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Product Analyst,C2,6.3
+AST-0112,Neil Joshi,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,QA Engineer,C3A,10.4
+AST-0113,Pooja Iyer,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Software Engineer,C4,13.7
+AST-0114,Aarav Pillai,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Risk Analyst,C5,18.9
+AST-0115,Meera Gupta,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,QA Engineer,C1 Y,0.9
+AST-0116,Vivaan Singh,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,QA Engineer,C1,1.6
+AST-0117,Ira Rao,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Business Analyst,C2,4.1
+AST-0118,Neil Kulkarni,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Risk Analyst,C3A,8.3
+AST-0119,Pooja Das,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Business Analyst,C4,13.3
+AST-0120,Aarav Sharma,BFSI,US Bank,MGR-BFSI-01-02,Kabir Nair,Risk Analyst,C5,15.5
+AST-0121,Meera Menon,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Software Engineer,C1 Y,0.9
+AST-0122,Vivaan Reddy,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Risk Analyst,C1,3.3
+AST-0123,Ira Verma,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Product Analyst,C2,4.3
+AST-0124,Neil Nair,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Product Analyst,C3A,7.5
+AST-0125,Pooja Malhotra,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Data Analyst,C4,13.5
+AST-0126,Aarav Mehta,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Risk Analyst,C5,17.0
+AST-0127,Meera Bose,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Product Analyst,C1 Y,1.0
+AST-0128,Vivaan Kapoor,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Data Analyst,C1,3.3
+AST-0129,Ira Chopra,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Business Analyst,C2,5.5
+AST-0130,Neil Khan,BFSI,US Bank,MGR-BFSI-01-03,Sana Menon,Software Engineer,C3A,9.4
+AST-0131,Pooja Patel,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,QA Engineer,C4,11.2
+AST-0132,Aarav Joshi,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Business Analyst,C5,15.6
+AST-0133,Meera Iyer,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,QA Engineer,C1 Y,0.7
+AST-0134,Vivaan Pillai,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Risk Analyst,C1,2.7
+AST-0135,Ira Gupta,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Risk Analyst,C2,5.2
+AST-0136,Neil Singh,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Business Analyst,C3A,9.0
+AST-0137,Pooja Rao,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Product Analyst,C4,12.0
+AST-0138,Aarav Kulkarni,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,QA Engineer,C5,18.7
+AST-0139,Meera Das,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,Risk Analyst,C1 Y,0.3
+AST-0140,Vivaan Sharma,BFSI,US Bank,MGR-BFSI-01-04,Karan Kulkarni,QA Engineer,C1,2.2
+AST-0141,Ira Menon,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,Software Engineer,C2,5.1
+AST-0142,Neil Reddy,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,QA Engineer,C3A,8.0
+AST-0143,Pooja Verma,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,Product Analyst,C4,14.0
+AST-0144,Aarav Nair,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,QA Engineer,C5,17.5
+AST-0145,Meera Malhotra,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,Data Analyst,C1 Y,0.7
+AST-0146,Vivaan Mehta,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,QA Engineer,C1,2.2
+AST-0147,Ira Bose,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,Risk Analyst,C2,5.9
+AST-0148,Neil Kapoor,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,QA Engineer,C3A,8.9
+AST-0149,Pooja Chopra,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,Product Analyst,C4,12.2
+AST-0150,Aarav Khan,BFSI,US Bank,MGR-BFSI-01-05,Ira Gupta,QA Engineer,C5,15.7
+AST-0151,Meera Patel,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,QA Engineer,C1 Y,0.9
+AST-0152,Vivaan Joshi,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Data Analyst,C1,3.0
+AST-0153,Ira Iyer,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,QA Engineer,C2,5.5
+AST-0154,Neil Pillai,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Product Analyst,C3A,10.9
+AST-0155,Pooja Gupta,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Software Engineer,C4,11.8
+AST-0156,Aarav Singh,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,QA Engineer,C5,17.9
+AST-0157,Meera Rao,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Business Analyst,C1 Y,0.7
+AST-0158,Vivaan Kulkarni,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Risk Analyst,C1,1.4
+AST-0159,Ira Das,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,QA Engineer,C2,4.5
+AST-0160,Neil Sharma,BFSI,SCB,MGR-BFSI-02-01,Dev Joshi,Product Analyst,C3A,9.4
+AST-0161,Pooja Menon,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Risk Analyst,C4,11.2
+AST-0162,Aarav Reddy,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Risk Analyst,C5,15.3
+AST-0163,Meera Verma,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,QA Engineer,C1 Y,0.1
+AST-0164,Vivaan Nair,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,QA Engineer,C1,2.2
+AST-0165,Ira Malhotra,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,QA Engineer,C2,5.2
+AST-0166,Neil Mehta,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Risk Analyst,C3A,10.5
+AST-0167,Pooja Bose,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Business Analyst,C4,12.4
+AST-0168,Aarav Kapoor,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Product Analyst,C5,15.8
+AST-0169,Meera Chopra,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Data Analyst,C1 Y,0.2
+AST-0170,Vivaan Khan,BFSI,SCB,MGR-BFSI-02-02,Tara Chopra,Product Analyst,C1,2.0
+AST-0171,Ira Patel,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Software Engineer,C2,4.3
+AST-0172,Neil Joshi,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,QA Engineer,C3A,7.6
+AST-0173,Pooja Iyer,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Risk Analyst,C4,12.2
+AST-0174,Aarav Pillai,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Data Analyst,C5,17.1
+AST-0175,Meera Gupta,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Product Analyst,C1 Y,0.2
+AST-0176,Vivaan Singh,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Product Analyst,C1,1.8
+AST-0177,Ira Rao,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,QA Engineer,C2,6.7
+AST-0178,Neil Kulkarni,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Business Analyst,C3A,9.9
+AST-0179,Pooja Das,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,QA Engineer,C4,11.6
+AST-0180,Aarav Sharma,BFSI,SCB,MGR-BFSI-02-03,Varun Mehta,Data Analyst,C5,18.8
+AST-0181,Meera Menon,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Business Analyst,C1 Y,0.3
+AST-0182,Vivaan Reddy,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Software Engineer,C1,3.7
+AST-0183,Ira Verma,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Risk Analyst,C2,6.1
+AST-0184,Neil Nair,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Data Analyst,C3A,7.4
+AST-0185,Pooja Malhotra,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,QA Engineer,C4,12.9
+AST-0186,Aarav Mehta,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Business Analyst,C5,16.8
+AST-0187,Meera Bose,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Data Analyst,C1 Y,0.3
+AST-0188,Vivaan Kapoor,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Business Analyst,C1,3.6
+AST-0189,Ira Chopra,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Software Engineer,C2,4.6
+AST-0190,Neil Khan,BFSI,SCB,MGR-BFSI-02-04,Ishita Verma,Risk Analyst,C3A,8.2
+AST-0191,Pooja Patel,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Product Analyst,C4,11.6
+AST-0192,Aarav Joshi,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Product Analyst,C5,17.8
+AST-0193,Meera Iyer,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Risk Analyst,C1 Y,0.3
+AST-0194,Vivaan Pillai,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Risk Analyst,C1,3.4
+AST-0195,Ira Gupta,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Software Engineer,C2,5.1
+AST-0196,Neil Singh,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Product Analyst,C3A,7.9
+AST-0197,Pooja Rao,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,QA Engineer,C4,13.4
+AST-0198,Aarav Kulkarni,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Data Analyst,C5,18.8
+AST-0199,Meera Das,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,QA Engineer,C1 Y,0.9
+AST-0200,Vivaan Sharma,BFSI,SCB,MGR-BFSI-02-05,Aarav Sharma,Software Engineer,C1,2.8

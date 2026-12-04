@@ -1,0 +1,601 @@
+﻿Associate_id,Associate_name,current_role,grade,career_aspiration,skill_category,skill_name,proficiency_level
+AST-0001,Meera Menon,Business Analyst,C1 Y,Build cloud and architecture expertise,AI,Generative AI,E1-Intermediate
+AST-0001,Meera Menon,Business Analyst,C1 Y,Build cloud and architecture expertise,DB,SQL Server,E0-Beginner
+AST-0001,Meera Menon,Business Analyst,C1 Y,Build cloud and architecture expertise,Cloud,Azure,E2-Professional
+AST-0002,Vivaan Reddy,Data Analyst,C1,Develop domain expertise,Cloud,GCP,E0-Beginner
+AST-0002,Vivaan Reddy,Data Analyst,C1,Develop domain expertise,Data Science,Machine Learning,E1-Intermediate
+AST-0002,Vivaan Reddy,Data Analyst,C1,Develop domain expertise,DB,MongoDB,E0-Beginner
+AST-0003,Ira Verma,Data Analyst,C2,Build cloud and architecture expertise,AI,Generative AI,E2-Professional
+AST-0003,Ira Verma,Data Analyst,C2,Build cloud and architecture expertise,Infrastructure,Linux,E1-Intermediate
+AST-0003,Ira Verma,Data Analyst,C2,Build cloud and architecture expertise,DB,MongoDB,E0-Beginner
+AST-0004,Neil Nair,QA Engineer,C3A,Move into people leadership,Infrastructure,Terraform,E2-Professional
+AST-0004,Neil Nair,QA Engineer,C3A,Move into people leadership,Cloud,Azure,E3-Master
+AST-0004,Neil Nair,QA Engineer,C3A,Move into people leadership,DB,SQL Server,E1-Intermediate
+AST-0005,Pooja Malhotra,Business Analyst,C4,Develop domain expertise,Cloud,AWS,E0-Beginner
+AST-0005,Pooja Malhotra,Business Analyst,C4,Develop domain expertise,DB,MongoDB,E1-Intermediate
+AST-0005,Pooja Malhotra,Business Analyst,C4,Develop domain expertise,Data Science,Statistical Modeling,E3-Master
+AST-0006,Aarav Mehta,Data Analyst,C5,Become a technical specialist,Data Science,Python,E1-Intermediate
+AST-0006,Aarav Mehta,Data Analyst,C5,Become a technical specialist,AI,Computer Vision,E1-Intermediate
+AST-0006,Aarav Mehta,Data Analyst,C5,Become a technical specialist,DB,Oracle,E1-Intermediate
+AST-0007,Meera Bose,QA Engineer,C1 Y,Develop domain expertise,Cloud,AWS,E2-Professional
+AST-0007,Meera Bose,QA Engineer,C1 Y,Develop domain expertise,DB,SQL Server,E0-Beginner
+AST-0007,Meera Bose,QA Engineer,C1 Y,Develop domain expertise,AI,Prompt Engineering,E2-Professional
+AST-0008,Vivaan Kapoor,Project Coordinator,C1,Build cloud and architecture expertise,Infrastructure,Linux,E1-Intermediate
+AST-0008,Vivaan Kapoor,Project Coordinator,C1,Build cloud and architecture expertise,Cloud,Azure,E3-Master
+AST-0008,Vivaan Kapoor,Project Coordinator,C1,Build cloud and architecture expertise,DB,Oracle,E1-Intermediate
+AST-0009,Ira Chopra,Software Engineer,C2,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0009,Ira Chopra,Software Engineer,C2,Move into people leadership,Data Science,Python,E3-Master
+AST-0009,Ira Chopra,Software Engineer,C2,Move into people leadership,DB,PostgreSQL,E3-Master
+AST-0010,Neil Khan,Project Coordinator,C3A,Transition into data and analytics,Data Science,Tableau,E0-Beginner
+AST-0010,Neil Khan,Project Coordinator,C3A,Transition into data and analytics,Infrastructure,Terraform,E3-Master
+AST-0010,Neil Khan,Project Coordinator,C3A,Transition into data and analytics,Cloud,Kubernetes,E2-Professional
+AST-0011,Pooja Patel,Project Coordinator,C4,Develop domain expertise,AI,Prompt Engineering,E3-Master
+AST-0011,Pooja Patel,Project Coordinator,C4,Develop domain expertise,Data Science,Machine Learning,E0-Beginner
+AST-0011,Pooja Patel,Project Coordinator,C4,Develop domain expertise,Cloud,Kubernetes,E2-Professional
+AST-0012,Aarav Joshi,Software Engineer,C5,Grow into product management,AI,Generative AI,E1-Intermediate
+AST-0012,Aarav Joshi,Software Engineer,C5,Grow into product management,DB,Oracle,E1-Intermediate
+AST-0012,Aarav Joshi,Software Engineer,C5,Grow into product management,Cloud,Azure,E3-Master
+AST-0013,Meera Iyer,Cloud Engineer,C1 Y,Develop domain expertise,DB,Oracle,E1-Intermediate
+AST-0013,Meera Iyer,Cloud Engineer,C1 Y,Develop domain expertise,Cloud,AWS,E3-Master
+AST-0013,Meera Iyer,Cloud Engineer,C1 Y,Develop domain expertise,AI,Computer Vision,E0-Beginner
+AST-0014,Vivaan Pillai,Business Analyst,C1,Become a technical specialist,AI,NLP,E0-Beginner
+AST-0014,Vivaan Pillai,Business Analyst,C1,Become a technical specialist,Infrastructure,Terraform,E1-Intermediate
+AST-0014,Vivaan Pillai,Business Analyst,C1,Become a technical specialist,DB,MongoDB,E2-Professional
+AST-0015,Ira Gupta,Business Analyst,C2,Grow into product management,AI,Generative AI,E0-Beginner
+AST-0015,Ira Gupta,Business Analyst,C2,Grow into product management,DB,PostgreSQL,E1-Intermediate
+AST-0015,Ira Gupta,Business Analyst,C2,Grow into product management,Data Science,Machine Learning,E0-Beginner
+AST-0016,Neil Singh,Data Analyst,C3A,Transition into data and analytics,Data Science,Tableau,E3-Master
+AST-0016,Neil Singh,Data Analyst,C3A,Transition into data and analytics,AI,Computer Vision,E0-Beginner
+AST-0016,Neil Singh,Data Analyst,C3A,Transition into data and analytics,Cloud,AWS,E2-Professional
+AST-0017,Pooja Rao,Project Coordinator,C4,Develop domain expertise,DB,Oracle,E1-Intermediate
+AST-0017,Pooja Rao,Project Coordinator,C4,Develop domain expertise,Infrastructure,Linux,E2-Professional
+AST-0017,Pooja Rao,Project Coordinator,C4,Develop domain expertise,AI,NLP,E1-Intermediate
+AST-0018,Aarav Kulkarni,Cloud Engineer,C5,Transition into data and analytics,Data Science,Tableau,E3-Master
+AST-0018,Aarav Kulkarni,Cloud Engineer,C5,Transition into data and analytics,DB,MongoDB,E2-Professional
+AST-0018,Aarav Kulkarni,Cloud Engineer,C5,Transition into data and analytics,Infrastructure,Terraform,E3-Master
+AST-0019,Meera Das,Software Engineer,C1 Y,Build cloud and architecture expertise,Cloud,GCP,E0-Beginner
+AST-0019,Meera Das,Software Engineer,C1 Y,Build cloud and architecture expertise,DB,PostgreSQL,E0-Beginner
+AST-0019,Meera Das,Software Engineer,C1 Y,Build cloud and architecture expertise,Data Science,Python,E2-Professional
+AST-0020,Vivaan Sharma,Business Analyst,C1,Build cloud and architecture expertise,DB,SQL Server,E2-Professional
+AST-0020,Vivaan Sharma,Business Analyst,C1,Build cloud and architecture expertise,Infrastructure,Linux,E3-Master
+AST-0020,Vivaan Sharma,Business Analyst,C1,Build cloud and architecture expertise,Data Science,Tableau,E3-Master
+AST-0021,Ira Menon,Data Analyst,C2,Become a technical specialist,AI,Generative AI,E2-Professional
+AST-0021,Ira Menon,Data Analyst,C2,Become a technical specialist,Data Science,Python,E2-Professional
+AST-0021,Ira Menon,Data Analyst,C2,Become a technical specialist,Infrastructure,Terraform,E3-Master
+AST-0022,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,AI,Computer Vision,E3-Master
+AST-0022,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,DB,PostgreSQL,E2-Professional
+AST-0022,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,Data Science,Machine Learning,E2-Professional
+AST-0023,Pooja Verma,Data Analyst,C4,Transition into data and analytics,DB,SQL Server,E1-Intermediate
+AST-0023,Pooja Verma,Data Analyst,C4,Transition into data and analytics,Cloud,Azure,E1-Intermediate
+AST-0023,Pooja Verma,Data Analyst,C4,Transition into data and analytics,Infrastructure,Linux,E2-Professional
+AST-0024,Aarav Nair,Software Engineer,C5,Build cloud and architecture expertise,DB,PostgreSQL,E2-Professional
+AST-0024,Aarav Nair,Software Engineer,C5,Build cloud and architecture expertise,Cloud,GCP,E0-Beginner
+AST-0024,Aarav Nair,Software Engineer,C5,Build cloud and architecture expertise,AI,Prompt Engineering,E3-Master
+AST-0025,Meera Malhotra,Software Engineer,C1 Y,Build cloud and architecture expertise,DB,Oracle,E0-Beginner
+AST-0025,Meera Malhotra,Software Engineer,C1 Y,Build cloud and architecture expertise,Infrastructure,Linux,E1-Intermediate
+AST-0025,Meera Malhotra,Software Engineer,C1 Y,Build cloud and architecture expertise,AI,Prompt Engineering,E0-Beginner
+AST-0026,Vivaan Mehta,QA Engineer,C1,Become a technical specialist,Data Science,Machine Learning,E3-Master
+AST-0026,Vivaan Mehta,QA Engineer,C1,Become a technical specialist,Cloud,Kubernetes,E2-Professional
+AST-0026,Vivaan Mehta,QA Engineer,C1,Become a technical specialist,Infrastructure,Linux,E2-Professional
+AST-0027,Ira Bose,Software Engineer,C2,Develop domain expertise,DB,Oracle,E1-Intermediate
+AST-0027,Ira Bose,Software Engineer,C2,Develop domain expertise,Infrastructure,Linux,E2-Professional
+AST-0027,Ira Bose,Software Engineer,C2,Develop domain expertise,AI,Computer Vision,E0-Beginner
+AST-0028,Neil Kapoor,Cloud Engineer,C3A,Move into people leadership,DB,SQL Server,E0-Beginner
+AST-0028,Neil Kapoor,Cloud Engineer,C3A,Move into people leadership,Cloud,Azure,E3-Master
+AST-0028,Neil Kapoor,Cloud Engineer,C3A,Move into people leadership,Data Science,Tableau,E1-Intermediate
+AST-0029,Pooja Chopra,Business Analyst,C4,Grow into product management,Data Science,Python,E1-Intermediate
+AST-0029,Pooja Chopra,Business Analyst,C4,Grow into product management,Cloud,AWS,E0-Beginner
+AST-0029,Pooja Chopra,Business Analyst,C4,Grow into product management,DB,SQL Server,E1-Intermediate
+AST-0030,Aarav Khan,Project Coordinator,C5,Transition into data and analytics,DB,MongoDB,E3-Master
+AST-0030,Aarav Khan,Project Coordinator,C5,Transition into data and analytics,AI,Computer Vision,E0-Beginner
+AST-0030,Aarav Khan,Project Coordinator,C5,Transition into data and analytics,Data Science,Machine Learning,E0-Beginner
+AST-0031,Meera Patel,QA Engineer,C1 Y,Grow into product management,AI,NLP,E3-Master
+AST-0031,Meera Patel,QA Engineer,C1 Y,Grow into product management,Infrastructure,Terraform,E3-Master
+AST-0031,Meera Patel,QA Engineer,C1 Y,Grow into product management,Data Science,Statistical Modeling,E3-Master
+AST-0032,Vivaan Joshi,QA Engineer,C1,Become a technical specialist,DB,Oracle,E3-Master
+AST-0032,Vivaan Joshi,QA Engineer,C1,Become a technical specialist,Cloud,Azure,E0-Beginner
+AST-0032,Vivaan Joshi,QA Engineer,C1,Become a technical specialist,Infrastructure,Linux,E2-Professional
+AST-0033,Ira Iyer,Data Analyst,C2,Move into people leadership,Cloud,GCP,E3-Master
+AST-0033,Ira Iyer,Data Analyst,C2,Move into people leadership,DB,MongoDB,E2-Professional
+AST-0033,Ira Iyer,Data Analyst,C2,Move into people leadership,Data Science,Tableau,E2-Professional
+AST-0034,Neil Pillai,QA Engineer,C3A,Move into people leadership,DB,PostgreSQL,E2-Professional
+AST-0034,Neil Pillai,QA Engineer,C3A,Move into people leadership,Cloud,Azure,E3-Master
+AST-0034,Neil Pillai,QA Engineer,C3A,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0035,Pooja Gupta,Software Engineer,C4,Develop domain expertise,AI,Prompt Engineering,E0-Beginner
+AST-0035,Pooja Gupta,Software Engineer,C4,Develop domain expertise,Infrastructure,Terraform,E2-Professional
+AST-0035,Pooja Gupta,Software Engineer,C4,Develop domain expertise,Cloud,Azure,E2-Professional
+AST-0036,Aarav Singh,Data Analyst,C5,Move into people leadership,DB,MongoDB,E2-Professional
+AST-0036,Aarav Singh,Data Analyst,C5,Move into people leadership,Infrastructure,CI/CD,E2-Professional
+AST-0036,Aarav Singh,Data Analyst,C5,Move into people leadership,Cloud,Azure,E3-Master
+AST-0037,Meera Rao,Data Analyst,C1 Y,Build cloud and architecture expertise,DB,PostgreSQL,E2-Professional
+AST-0037,Meera Rao,Data Analyst,C1 Y,Build cloud and architecture expertise,Infrastructure,CI/CD,E3-Master
+AST-0037,Meera Rao,Data Analyst,C1 Y,Build cloud and architecture expertise,Data Science,Tableau,E3-Master
+AST-0038,Vivaan Kulkarni,Software Engineer,C1,Become a technical specialist,Infrastructure,Linux,E2-Professional
+AST-0038,Vivaan Kulkarni,Software Engineer,C1,Become a technical specialist,AI,Prompt Engineering,E0-Beginner
+AST-0038,Vivaan Kulkarni,Software Engineer,C1,Become a technical specialist,DB,PostgreSQL,E0-Beginner
+AST-0039,Ira Das,Cloud Engineer,C2,Move into people leadership,Cloud,Azure,E2-Professional
+AST-0039,Ira Das,Cloud Engineer,C2,Move into people leadership,Data Science,Machine Learning,E3-Master
+AST-0039,Ira Das,Cloud Engineer,C2,Move into people leadership,DB,MongoDB,E3-Master
+AST-0040,Neil Sharma,Cloud Engineer,C3A,Transition into data and analytics,Infrastructure,Terraform,E0-Beginner
+AST-0040,Neil Sharma,Cloud Engineer,C3A,Transition into data and analytics,DB,PostgreSQL,E0-Beginner
+AST-0040,Neil Sharma,Cloud Engineer,C3A,Transition into data and analytics,Cloud,AWS,E1-Intermediate
+AST-0041,Pooja Menon,Cloud Engineer,C4,Develop domain expertise,Data Science,Tableau,E1-Intermediate
+AST-0041,Pooja Menon,Cloud Engineer,C4,Develop domain expertise,DB,Oracle,E3-Master
+AST-0041,Pooja Menon,Cloud Engineer,C4,Develop domain expertise,AI,Prompt Engineering,E0-Beginner
+AST-0042,Aarav Reddy,QA Engineer,C5,Build cloud and architecture expertise,DB,SQL Server,E2-Professional
+AST-0042,Aarav Reddy,QA Engineer,C5,Build cloud and architecture expertise,Cloud,Azure,E1-Intermediate
+AST-0042,Aarav Reddy,QA Engineer,C5,Build cloud and architecture expertise,Data Science,Tableau,E0-Beginner
+AST-0043,Meera Verma,Data Analyst,C1 Y,Build cloud and architecture expertise,AI,NLP,E0-Beginner
+AST-0043,Meera Verma,Data Analyst,C1 Y,Build cloud and architecture expertise,Data Science,Tableau,E2-Professional
+AST-0043,Meera Verma,Data Analyst,C1 Y,Build cloud and architecture expertise,Cloud,AWS,E3-Master
+AST-0044,Vivaan Nair,Data Analyst,C1,Move into people leadership,Data Science,Python,E0-Beginner
+AST-0044,Vivaan Nair,Data Analyst,C1,Move into people leadership,DB,Oracle,E0-Beginner
+AST-0044,Vivaan Nair,Data Analyst,C1,Move into people leadership,AI,Prompt Engineering,E3-Master
+AST-0045,Ira Malhotra,Project Coordinator,C2,Become a technical specialist,Data Science,Machine Learning,E3-Master
+AST-0045,Ira Malhotra,Project Coordinator,C2,Become a technical specialist,DB,Oracle,E1-Intermediate
+AST-0045,Ira Malhotra,Project Coordinator,C2,Become a technical specialist,AI,Generative AI,E0-Beginner
+AST-0046,Neil Mehta,Data Analyst,C3A,Move into people leadership,AI,Computer Vision,E0-Beginner
+AST-0046,Neil Mehta,Data Analyst,C3A,Move into people leadership,Data Science,Statistical Modeling,E0-Beginner
+AST-0046,Neil Mehta,Data Analyst,C3A,Move into people leadership,DB,MongoDB,E0-Beginner
+AST-0047,Pooja Bose,Cloud Engineer,C4,Transition into data and analytics,Cloud,Kubernetes,E3-Master
+AST-0047,Pooja Bose,Cloud Engineer,C4,Transition into data and analytics,DB,MongoDB,E2-Professional
+AST-0047,Pooja Bose,Cloud Engineer,C4,Transition into data and analytics,Infrastructure,Linux,E2-Professional
+AST-0048,Aarav Kapoor,Data Analyst,C5,Develop domain expertise,Infrastructure,CI/CD,E3-Master
+AST-0048,Aarav Kapoor,Data Analyst,C5,Develop domain expertise,Cloud,Azure,E3-Master
+AST-0048,Aarav Kapoor,Data Analyst,C5,Develop domain expertise,DB,SQL Server,E2-Professional
+AST-0049,Meera Chopra,Data Analyst,C1 Y,Grow into product management,Cloud,Azure,E2-Professional
+AST-0049,Meera Chopra,Data Analyst,C1 Y,Grow into product management,Data Science,Python,E1-Intermediate
+AST-0049,Meera Chopra,Data Analyst,C1 Y,Grow into product management,DB,SQL Server,E2-Professional
+AST-0050,Vivaan Khan,Cloud Engineer,C1,Become a technical specialist,Cloud,AWS,E2-Professional
+AST-0050,Vivaan Khan,Cloud Engineer,C1,Become a technical specialist,DB,Oracle,E3-Master
+AST-0050,Vivaan Khan,Cloud Engineer,C1,Become a technical specialist,AI,Prompt Engineering,E0-Beginner
+AST-0051,Ira Patel,Cloud Engineer,C2,Become a technical specialist,Data Science,Statistical Modeling,E2-Professional
+AST-0051,Ira Patel,Cloud Engineer,C2,Become a technical specialist,Infrastructure,Linux,E0-Beginner
+AST-0051,Ira Patel,Cloud Engineer,C2,Become a technical specialist,Cloud,GCP,E0-Beginner
+AST-0052,Neil Joshi,Project Coordinator,C3A,Transition into data and analytics,Infrastructure,CI/CD,E2-Professional
+AST-0052,Neil Joshi,Project Coordinator,C3A,Transition into data and analytics,Data Science,Python,E2-Professional
+AST-0052,Neil Joshi,Project Coordinator,C3A,Transition into data and analytics,AI,NLP,E2-Professional
+AST-0053,Pooja Iyer,Cloud Engineer,C4,Become a technical specialist,AI,NLP,E3-Master
+AST-0053,Pooja Iyer,Cloud Engineer,C4,Become a technical specialist,Data Science,Python,E2-Professional
+AST-0053,Pooja Iyer,Cloud Engineer,C4,Become a technical specialist,Infrastructure,CI/CD,E3-Master
+AST-0054,Aarav Pillai,Project Coordinator,C5,Transition into data and analytics,Cloud,Kubernetes,E3-Master
+AST-0054,Aarav Pillai,Project Coordinator,C5,Transition into data and analytics,Data Science,Tableau,E1-Intermediate
+AST-0054,Aarav Pillai,Project Coordinator,C5,Transition into data and analytics,DB,SQL Server,E2-Professional
+AST-0055,Meera Gupta,Project Coordinator,C1 Y,Transition into data and analytics,Cloud,Azure,E3-Master
+AST-0055,Meera Gupta,Project Coordinator,C1 Y,Transition into data and analytics,Data Science,Python,E1-Intermediate
+AST-0055,Meera Gupta,Project Coordinator,C1 Y,Transition into data and analytics,Infrastructure,Docker,E2-Professional
+AST-0056,Vivaan Singh,Project Coordinator,C1,Grow into product management,Infrastructure,CI/CD,E3-Master
+AST-0056,Vivaan Singh,Project Coordinator,C1,Grow into product management,Cloud,Azure,E2-Professional
+AST-0056,Vivaan Singh,Project Coordinator,C1,Grow into product management,AI,NLP,E2-Professional
+AST-0057,Ira Rao,Project Coordinator,C2,Transition into data and analytics,Cloud,AWS,E0-Beginner
+AST-0057,Ira Rao,Project Coordinator,C2,Transition into data and analytics,Infrastructure,Docker,E2-Professional
+AST-0057,Ira Rao,Project Coordinator,C2,Transition into data and analytics,DB,SQL Server,E1-Intermediate
+AST-0058,Neil Kulkarni,Cloud Engineer,C3A,Become a technical specialist,Cloud,AWS,E1-Intermediate
+AST-0058,Neil Kulkarni,Cloud Engineer,C3A,Become a technical specialist,AI,Generative AI,E2-Professional
+AST-0058,Neil Kulkarni,Cloud Engineer,C3A,Become a technical specialist,Data Science,Python,E1-Intermediate
+AST-0059,Pooja Das,Software Engineer,C4,Move into people leadership,DB,Oracle,E3-Master
+AST-0059,Pooja Das,Software Engineer,C4,Move into people leadership,AI,Generative AI,E0-Beginner
+AST-0059,Pooja Das,Software Engineer,C4,Move into people leadership,Infrastructure,CI/CD,E0-Beginner
+AST-0060,Aarav Sharma,Cloud Engineer,C5,Grow into product management,Infrastructure,CI/CD,E2-Professional
+AST-0060,Aarav Sharma,Cloud Engineer,C5,Grow into product management,Data Science,Python,E0-Beginner
+AST-0060,Aarav Sharma,Cloud Engineer,C5,Grow into product management,Cloud,Kubernetes,E0-Beginner
+AST-0061,Meera Menon,Cloud Engineer,C1 Y,Become a technical specialist,Cloud,Kubernetes,E1-Intermediate
+AST-0061,Meera Menon,Cloud Engineer,C1 Y,Become a technical specialist,AI,Computer Vision,E1-Intermediate
+AST-0061,Meera Menon,Cloud Engineer,C1 Y,Become a technical specialist,Data Science,Tableau,E3-Master
+AST-0062,Vivaan Reddy,Data Analyst,C1,Build cloud and architecture expertise,DB,Oracle,E0-Beginner
+AST-0062,Vivaan Reddy,Data Analyst,C1,Build cloud and architecture expertise,Data Science,Machine Learning,E0-Beginner
+AST-0062,Vivaan Reddy,Data Analyst,C1,Build cloud and architecture expertise,Cloud,AWS,E3-Master
+AST-0063,Ira Verma,Business Analyst,C2,Become a technical specialist,Data Science,Python,E3-Master
+AST-0063,Ira Verma,Business Analyst,C2,Become a technical specialist,Infrastructure,Terraform,E1-Intermediate
+AST-0063,Ira Verma,Business Analyst,C2,Become a technical specialist,Cloud,AWS,E2-Professional
+AST-0064,Neil Nair,Cloud Engineer,C3A,Develop domain expertise,DB,PostgreSQL,E1-Intermediate
+AST-0064,Neil Nair,Cloud Engineer,C3A,Develop domain expertise,Infrastructure,Linux,E2-Professional
+AST-0064,Neil Nair,Cloud Engineer,C3A,Develop domain expertise,Data Science,Machine Learning,E2-Professional
+AST-0065,Pooja Malhotra,Project Coordinator,C4,Grow into product management,DB,SQL Server,E1-Intermediate
+AST-0065,Pooja Malhotra,Project Coordinator,C4,Grow into product management,Infrastructure,Terraform,E2-Professional
+AST-0065,Pooja Malhotra,Project Coordinator,C4,Grow into product management,Cloud,GCP,E2-Professional
+AST-0066,Aarav Mehta,Cloud Engineer,C5,Move into people leadership,Data Science,Statistical Modeling,E2-Professional
+AST-0066,Aarav Mehta,Cloud Engineer,C5,Move into people leadership,AI,Generative AI,E1-Intermediate
+AST-0066,Aarav Mehta,Cloud Engineer,C5,Move into people leadership,DB,SQL Server,E2-Professional
+AST-0067,Meera Bose,Cloud Engineer,C1 Y,Build cloud and architecture expertise,Infrastructure,Terraform,E1-Intermediate
+AST-0067,Meera Bose,Cloud Engineer,C1 Y,Build cloud and architecture expertise,Data Science,Tableau,E0-Beginner
+AST-0067,Meera Bose,Cloud Engineer,C1 Y,Build cloud and architecture expertise,AI,Generative AI,E3-Master
+AST-0068,Vivaan Kapoor,Business Analyst,C1,Move into people leadership,Cloud,GCP,E2-Professional
+AST-0068,Vivaan Kapoor,Business Analyst,C1,Move into people leadership,AI,Generative AI,E3-Master
+AST-0068,Vivaan Kapoor,Business Analyst,C1,Move into people leadership,DB,Oracle,E1-Intermediate
+AST-0069,Ira Chopra,Software Engineer,C2,Become a technical specialist,Data Science,Python,E3-Master
+AST-0069,Ira Chopra,Software Engineer,C2,Become a technical specialist,Infrastructure,Linux,E3-Master
+AST-0069,Ira Chopra,Software Engineer,C2,Become a technical specialist,Cloud,Azure,E2-Professional
+AST-0070,Neil Khan,QA Engineer,C3A,Move into people leadership,Cloud,Azure,E2-Professional
+AST-0070,Neil Khan,QA Engineer,C3A,Move into people leadership,AI,Computer Vision,E3-Master
+AST-0070,Neil Khan,QA Engineer,C3A,Move into people leadership,Data Science,Machine Learning,E2-Professional
+AST-0071,Pooja Patel,Project Coordinator,C4,Move into people leadership,AI,Prompt Engineering,E3-Master
+AST-0071,Pooja Patel,Project Coordinator,C4,Move into people leadership,Cloud,Kubernetes,E1-Intermediate
+AST-0071,Pooja Patel,Project Coordinator,C4,Move into people leadership,Data Science,Python,E0-Beginner
+AST-0072,Aarav Joshi,Business Analyst,C5,Grow into product management,Cloud,GCP,E0-Beginner
+AST-0072,Aarav Joshi,Business Analyst,C5,Grow into product management,Data Science,Statistical Modeling,E3-Master
+AST-0072,Aarav Joshi,Business Analyst,C5,Grow into product management,AI,Prompt Engineering,E1-Intermediate
+AST-0073,Meera Iyer,Business Analyst,C1 Y,Build cloud and architecture expertise,Infrastructure,CI/CD,E0-Beginner
+AST-0073,Meera Iyer,Business Analyst,C1 Y,Build cloud and architecture expertise,Cloud,Kubernetes,E1-Intermediate
+AST-0073,Meera Iyer,Business Analyst,C1 Y,Build cloud and architecture expertise,AI,Computer Vision,E1-Intermediate
+AST-0074,Vivaan Pillai,Data Analyst,C1,Transition into data and analytics,AI,NLP,E2-Professional
+AST-0074,Vivaan Pillai,Data Analyst,C1,Transition into data and analytics,Cloud,Azure,E2-Professional
+AST-0074,Vivaan Pillai,Data Analyst,C1,Transition into data and analytics,Data Science,Python,E2-Professional
+AST-0075,Ira Gupta,Software Engineer,C2,Grow into product management,Data Science,Python,E3-Master
+AST-0075,Ira Gupta,Software Engineer,C2,Grow into product management,DB,MongoDB,E0-Beginner
+AST-0075,Ira Gupta,Software Engineer,C2,Grow into product management,Infrastructure,CI/CD,E2-Professional
+AST-0076,Neil Singh,Project Coordinator,C3A,Transition into data and analytics,Infrastructure,Docker,E3-Master
+AST-0076,Neil Singh,Project Coordinator,C3A,Transition into data and analytics,Data Science,Machine Learning,E0-Beginner
+AST-0076,Neil Singh,Project Coordinator,C3A,Transition into data and analytics,DB,Oracle,E1-Intermediate
+AST-0077,Pooja Rao,Cloud Engineer,C4,Become a technical specialist,Cloud,Azure,E0-Beginner
+AST-0077,Pooja Rao,Cloud Engineer,C4,Become a technical specialist,Data Science,Tableau,E3-Master
+AST-0077,Pooja Rao,Cloud Engineer,C4,Become a technical specialist,Infrastructure,Docker,E3-Master
+AST-0078,Aarav Kulkarni,Project Coordinator,C5,Build cloud and architecture expertise,Data Science,Machine Learning,E0-Beginner
+AST-0078,Aarav Kulkarni,Project Coordinator,C5,Build cloud and architecture expertise,AI,Prompt Engineering,E0-Beginner
+AST-0078,Aarav Kulkarni,Project Coordinator,C5,Build cloud and architecture expertise,Infrastructure,Linux,E3-Master
+AST-0079,Meera Das,QA Engineer,C1 Y,Move into people leadership,Infrastructure,Linux,E1-Intermediate
+AST-0079,Meera Das,QA Engineer,C1 Y,Move into people leadership,DB,MongoDB,E2-Professional
+AST-0079,Meera Das,QA Engineer,C1 Y,Move into people leadership,AI,Prompt Engineering,E3-Master
+AST-0080,Vivaan Sharma,Project Coordinator,C1,Become a technical specialist,Cloud,GCP,E2-Professional
+AST-0080,Vivaan Sharma,Project Coordinator,C1,Become a technical specialist,DB,MongoDB,E3-Master
+AST-0080,Vivaan Sharma,Project Coordinator,C1,Become a technical specialist,Data Science,Machine Learning,E0-Beginner
+AST-0081,Ira Menon,Business Analyst,C2,Become a technical specialist,Data Science,Statistical Modeling,E3-Master
+AST-0081,Ira Menon,Business Analyst,C2,Become a technical specialist,AI,NLP,E2-Professional
+AST-0081,Ira Menon,Business Analyst,C2,Become a technical specialist,Cloud,GCP,E2-Professional
+AST-0082,Neil Reddy,Business Analyst,C3A,Grow into product management,Cloud,AWS,E1-Intermediate
+AST-0082,Neil Reddy,Business Analyst,C3A,Grow into product management,DB,Oracle,E0-Beginner
+AST-0082,Neil Reddy,Business Analyst,C3A,Grow into product management,Data Science,Tableau,E3-Master
+AST-0083,Pooja Verma,Software Engineer,C4,Develop domain expertise,DB,Oracle,E1-Intermediate
+AST-0083,Pooja Verma,Software Engineer,C4,Develop domain expertise,Infrastructure,Terraform,E3-Master
+AST-0083,Pooja Verma,Software Engineer,C4,Develop domain expertise,AI,NLP,E0-Beginner
+AST-0084,Aarav Nair,Cloud Engineer,C5,Become a technical specialist,Infrastructure,Linux,E0-Beginner
+AST-0084,Aarav Nair,Cloud Engineer,C5,Become a technical specialist,DB,MongoDB,E2-Professional
+AST-0084,Aarav Nair,Cloud Engineer,C5,Become a technical specialist,Cloud,Kubernetes,E3-Master
+AST-0085,Meera Malhotra,Data Analyst,C1 Y,Develop domain expertise,DB,SQL Server,E3-Master
+AST-0085,Meera Malhotra,Data Analyst,C1 Y,Develop domain expertise,Data Science,Machine Learning,E0-Beginner
+AST-0085,Meera Malhotra,Data Analyst,C1 Y,Develop domain expertise,Infrastructure,CI/CD,E3-Master
+AST-0086,Vivaan Mehta,Business Analyst,C1,Grow into product management,Cloud,GCP,E2-Professional
+AST-0086,Vivaan Mehta,Business Analyst,C1,Grow into product management,Data Science,Tableau,E0-Beginner
+AST-0086,Vivaan Mehta,Business Analyst,C1,Grow into product management,Infrastructure,Docker,E0-Beginner
+AST-0087,Ira Bose,Cloud Engineer,C2,Move into people leadership,Cloud,Azure,E0-Beginner
+AST-0087,Ira Bose,Cloud Engineer,C2,Move into people leadership,Infrastructure,Docker,E3-Master
+AST-0087,Ira Bose,Cloud Engineer,C2,Move into people leadership,AI,NLP,E0-Beginner
+AST-0088,Neil Kapoor,Cloud Engineer,C3A,Build cloud and architecture expertise,AI,Prompt Engineering,E3-Master
+AST-0088,Neil Kapoor,Cloud Engineer,C3A,Build cloud and architecture expertise,Data Science,Python,E0-Beginner
+AST-0088,Neil Kapoor,Cloud Engineer,C3A,Build cloud and architecture expertise,Cloud,Kubernetes,E1-Intermediate
+AST-0089,Pooja Chopra,Data Analyst,C4,Move into people leadership,Data Science,Statistical Modeling,E2-Professional
+AST-0089,Pooja Chopra,Data Analyst,C4,Move into people leadership,Cloud,Kubernetes,E3-Master
+AST-0089,Pooja Chopra,Data Analyst,C4,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0090,Aarav Khan,Project Coordinator,C5,Develop domain expertise,Cloud,AWS,E1-Intermediate
+AST-0090,Aarav Khan,Project Coordinator,C5,Develop domain expertise,Infrastructure,Docker,E1-Intermediate
+AST-0090,Aarav Khan,Project Coordinator,C5,Develop domain expertise,Data Science,Machine Learning,E2-Professional
+AST-0091,Meera Patel,Data Analyst,C1 Y,Grow into product management,Cloud,Azure,E1-Intermediate
+AST-0091,Meera Patel,Data Analyst,C1 Y,Grow into product management,Data Science,Statistical Modeling,E2-Professional
+AST-0091,Meera Patel,Data Analyst,C1 Y,Grow into product management,AI,NLP,E1-Intermediate
+AST-0092,Vivaan Joshi,Software Engineer,C1,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0092,Vivaan Joshi,Software Engineer,C1,Move into people leadership,Infrastructure,Docker,E3-Master
+AST-0092,Vivaan Joshi,Software Engineer,C1,Move into people leadership,Cloud,AWS,E3-Master
+AST-0093,Ira Iyer,Cloud Engineer,C2,Become a technical specialist,Infrastructure,CI/CD,E0-Beginner
+AST-0093,Ira Iyer,Cloud Engineer,C2,Become a technical specialist,Data Science,Python,E0-Beginner
+AST-0093,Ira Iyer,Cloud Engineer,C2,Become a technical specialist,AI,Computer Vision,E1-Intermediate
+AST-0094,Neil Pillai,Cloud Engineer,C3A,Become a technical specialist,Infrastructure,Docker,E1-Intermediate
+AST-0094,Neil Pillai,Cloud Engineer,C3A,Become a technical specialist,Data Science,Python,E3-Master
+AST-0094,Neil Pillai,Cloud Engineer,C3A,Become a technical specialist,AI,Computer Vision,E3-Master
+AST-0095,Pooja Gupta,Data Analyst,C4,Develop domain expertise,Infrastructure,Docker,E3-Master
+AST-0095,Pooja Gupta,Data Analyst,C4,Develop domain expertise,Cloud,Azure,E2-Professional
+AST-0095,Pooja Gupta,Data Analyst,C4,Develop domain expertise,Data Science,Python,E1-Intermediate
+AST-0096,Aarav Singh,Cloud Engineer,C5,Build cloud and architecture expertise,DB,Oracle,E0-Beginner
+AST-0096,Aarav Singh,Cloud Engineer,C5,Build cloud and architecture expertise,Infrastructure,Terraform,E3-Master
+AST-0096,Aarav Singh,Cloud Engineer,C5,Build cloud and architecture expertise,Data Science,Python,E3-Master
+AST-0097,Meera Rao,Cloud Engineer,C1 Y,Transition into data and analytics,AI,Computer Vision,E3-Master
+AST-0097,Meera Rao,Cloud Engineer,C1 Y,Transition into data and analytics,Cloud,GCP,E3-Master
+AST-0097,Meera Rao,Cloud Engineer,C1 Y,Transition into data and analytics,Infrastructure,CI/CD,E3-Master
+AST-0098,Vivaan Kulkarni,Project Coordinator,C1,Grow into product management,DB,SQL Server,E1-Intermediate
+AST-0098,Vivaan Kulkarni,Project Coordinator,C1,Grow into product management,Data Science,Statistical Modeling,E1-Intermediate
+AST-0098,Vivaan Kulkarni,Project Coordinator,C1,Grow into product management,Infrastructure,Docker,E3-Master
+AST-0099,Ira Das,Project Coordinator,C2,Transition into data and analytics,Infrastructure,CI/CD,E0-Beginner
+AST-0099,Ira Das,Project Coordinator,C2,Transition into data and analytics,Data Science,Python,E1-Intermediate
+AST-0099,Ira Das,Project Coordinator,C2,Transition into data and analytics,Cloud,Kubernetes,E1-Intermediate
+AST-0100,Neil Sharma,QA Engineer,C3A,Transition into data and analytics,DB,SQL Server,E0-Beginner
+AST-0100,Neil Sharma,QA Engineer,C3A,Transition into data and analytics,AI,NLP,E1-Intermediate
+AST-0100,Neil Sharma,QA Engineer,C3A,Transition into data and analytics,Cloud,Kubernetes,E0-Beginner
+AST-0101,Pooja Menon,Data Analyst,C4,Develop domain expertise,Cloud,Azure,E3-Master
+AST-0101,Pooja Menon,Data Analyst,C4,Develop domain expertise,AI,NLP,E1-Intermediate
+AST-0101,Pooja Menon,Data Analyst,C4,Develop domain expertise,Infrastructure,Linux,E1-Intermediate
+AST-0102,Aarav Reddy,Data Analyst,C5,Build cloud and architecture expertise,Data Science,Statistical Modeling,E2-Professional
+AST-0102,Aarav Reddy,Data Analyst,C5,Build cloud and architecture expertise,Infrastructure,Terraform,E1-Intermediate
+AST-0102,Aarav Reddy,Data Analyst,C5,Build cloud and architecture expertise,AI,NLP,E3-Master
+AST-0103,Meera Verma,QA Engineer,C1 Y,Build cloud and architecture expertise,Cloud,Azure,E0-Beginner
+AST-0103,Meera Verma,QA Engineer,C1 Y,Build cloud and architecture expertise,DB,MongoDB,E0-Beginner
+AST-0103,Meera Verma,QA Engineer,C1 Y,Build cloud and architecture expertise,Infrastructure,Terraform,E0-Beginner
+AST-0104,Vivaan Nair,Business Analyst,C1,Transition into data and analytics,DB,SQL Server,E1-Intermediate
+AST-0104,Vivaan Nair,Business Analyst,C1,Transition into data and analytics,AI,Generative AI,E0-Beginner
+AST-0104,Vivaan Nair,Business Analyst,C1,Transition into data and analytics,Infrastructure,Terraform,E0-Beginner
+AST-0105,Ira Malhotra,QA Engineer,C2,Grow into product management,Data Science,Python,E1-Intermediate
+AST-0105,Ira Malhotra,QA Engineer,C2,Grow into product management,Cloud,Azure,E3-Master
+AST-0105,Ira Malhotra,QA Engineer,C2,Grow into product management,Infrastructure,Docker,E3-Master
+AST-0106,Neil Mehta,Data Analyst,C3A,Develop domain expertise,Data Science,Statistical Modeling,E1-Intermediate
+AST-0106,Neil Mehta,Data Analyst,C3A,Develop domain expertise,Infrastructure,CI/CD,E2-Professional
+AST-0106,Neil Mehta,Data Analyst,C3A,Develop domain expertise,AI,Prompt Engineering,E2-Professional
+AST-0107,Pooja Bose,Risk Analyst,C4,Build cloud and architecture expertise,DB,MongoDB,E3-Master
+AST-0107,Pooja Bose,Risk Analyst,C4,Build cloud and architecture expertise,Infrastructure,Docker,E2-Professional
+AST-0107,Pooja Bose,Risk Analyst,C4,Build cloud and architecture expertise,AI,NLP,E3-Master
+AST-0108,Aarav Kapoor,Risk Analyst,C5,Build cloud and architecture expertise,Infrastructure,Docker,E1-Intermediate
+AST-0108,Aarav Kapoor,Risk Analyst,C5,Build cloud and architecture expertise,Cloud,AWS,E0-Beginner
+AST-0108,Aarav Kapoor,Risk Analyst,C5,Build cloud and architecture expertise,AI,Computer Vision,E2-Professional
+AST-0109,Meera Chopra,Risk Analyst,C1 Y,Move into people leadership,Data Science,Tableau,E1-Intermediate
+AST-0109,Meera Chopra,Risk Analyst,C1 Y,Move into people leadership,AI,Generative AI,E1-Intermediate
+AST-0109,Meera Chopra,Risk Analyst,C1 Y,Move into people leadership,Infrastructure,Linux,E2-Professional
+AST-0110,Vivaan Khan,QA Engineer,C1,Move into people leadership,DB,PostgreSQL,E3-Master
+AST-0110,Vivaan Khan,QA Engineer,C1,Move into people leadership,Data Science,Statistical Modeling,E1-Intermediate
+AST-0110,Vivaan Khan,QA Engineer,C1,Move into people leadership,Infrastructure,Linux,E1-Intermediate
+AST-0111,Ira Patel,Product Analyst,C2,Grow into product management,AI,NLP,E0-Beginner
+AST-0111,Ira Patel,Product Analyst,C2,Grow into product management,Infrastructure,Linux,E1-Intermediate
+AST-0111,Ira Patel,Product Analyst,C2,Grow into product management,DB,MongoDB,E1-Intermediate
+AST-0112,Neil Joshi,QA Engineer,C3A,Develop domain expertise,AI,NLP,E1-Intermediate
+AST-0112,Neil Joshi,QA Engineer,C3A,Develop domain expertise,Data Science,Statistical Modeling,E3-Master
+AST-0112,Neil Joshi,QA Engineer,C3A,Develop domain expertise,DB,MongoDB,E3-Master
+AST-0113,Pooja Iyer,Software Engineer,C4,Grow into product management,Infrastructure,Docker,E1-Intermediate
+AST-0113,Pooja Iyer,Software Engineer,C4,Grow into product management,AI,Generative AI,E3-Master
+AST-0113,Pooja Iyer,Software Engineer,C4,Grow into product management,Cloud,Kubernetes,E3-Master
+AST-0114,Aarav Pillai,Risk Analyst,C5,Develop domain expertise,AI,Prompt Engineering,E0-Beginner
+AST-0114,Aarav Pillai,Risk Analyst,C5,Develop domain expertise,Data Science,Tableau,E1-Intermediate
+AST-0114,Aarav Pillai,Risk Analyst,C5,Develop domain expertise,Cloud,AWS,E2-Professional
+AST-0115,Meera Gupta,QA Engineer,C1 Y,Develop domain expertise,AI,Computer Vision,E3-Master
+AST-0115,Meera Gupta,QA Engineer,C1 Y,Develop domain expertise,DB,PostgreSQL,E3-Master
+AST-0115,Meera Gupta,QA Engineer,C1 Y,Develop domain expertise,Cloud,AWS,E0-Beginner
+AST-0116,Vivaan Singh,QA Engineer,C1,Become a technical specialist,Data Science,Machine Learning,E3-Master
+AST-0116,Vivaan Singh,QA Engineer,C1,Become a technical specialist,Cloud,GCP,E1-Intermediate
+AST-0116,Vivaan Singh,QA Engineer,C1,Become a technical specialist,Infrastructure,CI/CD,E2-Professional
+AST-0117,Ira Rao,Business Analyst,C2,Develop domain expertise,Cloud,GCP,E3-Master
+AST-0117,Ira Rao,Business Analyst,C2,Develop domain expertise,Infrastructure,Docker,E0-Beginner
+AST-0117,Ira Rao,Business Analyst,C2,Develop domain expertise,Data Science,Python,E2-Professional
+AST-0118,Neil Kulkarni,Risk Analyst,C3A,Become a technical specialist,Cloud,GCP,E1-Intermediate
+AST-0118,Neil Kulkarni,Risk Analyst,C3A,Become a technical specialist,DB,PostgreSQL,E0-Beginner
+AST-0118,Neil Kulkarni,Risk Analyst,C3A,Become a technical specialist,Data Science,Python,E3-Master
+AST-0119,Pooja Das,Business Analyst,C4,Transition into data and analytics,AI,Generative AI,E2-Professional
+AST-0119,Pooja Das,Business Analyst,C4,Transition into data and analytics,DB,PostgreSQL,E3-Master
+AST-0119,Pooja Das,Business Analyst,C4,Transition into data and analytics,Data Science,Tableau,E1-Intermediate
+AST-0120,Aarav Sharma,Risk Analyst,C5,Transition into data and analytics,Cloud,AWS,E2-Professional
+AST-0120,Aarav Sharma,Risk Analyst,C5,Transition into data and analytics,DB,Oracle,E1-Intermediate
+AST-0120,Aarav Sharma,Risk Analyst,C5,Transition into data and analytics,AI,Prompt Engineering,E3-Master
+AST-0121,Meera Menon,Software Engineer,C1 Y,Develop domain expertise,AI,Prompt Engineering,E3-Master
+AST-0121,Meera Menon,Software Engineer,C1 Y,Develop domain expertise,Cloud,Kubernetes,E1-Intermediate
+AST-0121,Meera Menon,Software Engineer,C1 Y,Develop domain expertise,DB,MongoDB,E1-Intermediate
+AST-0122,Vivaan Reddy,Risk Analyst,C1,Grow into product management,DB,PostgreSQL,E1-Intermediate
+AST-0122,Vivaan Reddy,Risk Analyst,C1,Grow into product management,Cloud,AWS,E0-Beginner
+AST-0122,Vivaan Reddy,Risk Analyst,C1,Grow into product management,AI,NLP,E1-Intermediate
+AST-0123,Ira Verma,Product Analyst,C2,Move into people leadership,AI,Prompt Engineering,E1-Intermediate
+AST-0123,Ira Verma,Product Analyst,C2,Move into people leadership,Data Science,Statistical Modeling,E2-Professional
+AST-0123,Ira Verma,Product Analyst,C2,Move into people leadership,DB,SQL Server,E0-Beginner
+AST-0124,Neil Nair,Product Analyst,C3A,Transition into data and analytics,Infrastructure,Terraform,E1-Intermediate
+AST-0124,Neil Nair,Product Analyst,C3A,Transition into data and analytics,AI,Computer Vision,E0-Beginner
+AST-0124,Neil Nair,Product Analyst,C3A,Transition into data and analytics,Data Science,Python,E0-Beginner
+AST-0125,Pooja Malhotra,Data Analyst,C4,Move into people leadership,DB,SQL Server,E3-Master
+AST-0125,Pooja Malhotra,Data Analyst,C4,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0125,Pooja Malhotra,Data Analyst,C4,Move into people leadership,Cloud,Azure,E3-Master
+AST-0126,Aarav Mehta,Risk Analyst,C5,Build cloud and architecture expertise,Cloud,Azure,E1-Intermediate
+AST-0126,Aarav Mehta,Risk Analyst,C5,Build cloud and architecture expertise,DB,Oracle,E0-Beginner
+AST-0126,Aarav Mehta,Risk Analyst,C5,Build cloud and architecture expertise,Data Science,Python,E0-Beginner
+AST-0127,Meera Bose,Product Analyst,C1 Y,Become a technical specialist,Infrastructure,Linux,E1-Intermediate
+AST-0127,Meera Bose,Product Analyst,C1 Y,Become a technical specialist,Data Science,Python,E2-Professional
+AST-0127,Meera Bose,Product Analyst,C1 Y,Become a technical specialist,DB,MongoDB,E0-Beginner
+AST-0128,Vivaan Kapoor,Data Analyst,C1,Develop domain expertise,Data Science,Statistical Modeling,E3-Master
+AST-0128,Vivaan Kapoor,Data Analyst,C1,Develop domain expertise,Cloud,GCP,E1-Intermediate
+AST-0128,Vivaan Kapoor,Data Analyst,C1,Develop domain expertise,Infrastructure,Docker,E1-Intermediate
+AST-0129,Ira Chopra,Business Analyst,C2,Become a technical specialist,Cloud,AWS,E2-Professional
+AST-0129,Ira Chopra,Business Analyst,C2,Become a technical specialist,DB,Oracle,E1-Intermediate
+AST-0129,Ira Chopra,Business Analyst,C2,Become a technical specialist,Infrastructure,CI/CD,E1-Intermediate
+AST-0130,Neil Khan,Software Engineer,C3A,Move into people leadership,AI,Computer Vision,E1-Intermediate
+AST-0130,Neil Khan,Software Engineer,C3A,Move into people leadership,Infrastructure,CI/CD,E3-Master
+AST-0130,Neil Khan,Software Engineer,C3A,Move into people leadership,Cloud,Azure,E0-Beginner
+AST-0131,Pooja Patel,QA Engineer,C4,Develop domain expertise,Data Science,Python,E3-Master
+AST-0131,Pooja Patel,QA Engineer,C4,Develop domain expertise,Infrastructure,Linux,E0-Beginner
+AST-0131,Pooja Patel,QA Engineer,C4,Develop domain expertise,DB,PostgreSQL,E1-Intermediate
+AST-0132,Aarav Joshi,Business Analyst,C5,Move into people leadership,Infrastructure,Linux,E1-Intermediate
+AST-0132,Aarav Joshi,Business Analyst,C5,Move into people leadership,DB,MongoDB,E2-Professional
+AST-0132,Aarav Joshi,Business Analyst,C5,Move into people leadership,Data Science,Machine Learning,E1-Intermediate
+AST-0133,Meera Iyer,QA Engineer,C1 Y,Become a technical specialist,DB,Oracle,E0-Beginner
+AST-0133,Meera Iyer,QA Engineer,C1 Y,Become a technical specialist,AI,NLP,E0-Beginner
+AST-0133,Meera Iyer,QA Engineer,C1 Y,Become a technical specialist,Cloud,Azure,E3-Master
+AST-0134,Vivaan Pillai,Risk Analyst,C1,Grow into product management,DB,PostgreSQL,E0-Beginner
+AST-0134,Vivaan Pillai,Risk Analyst,C1,Grow into product management,Data Science,Statistical Modeling,E1-Intermediate
+AST-0134,Vivaan Pillai,Risk Analyst,C1,Grow into product management,AI,Generative AI,E1-Intermediate
+AST-0135,Ira Gupta,Risk Analyst,C2,Build cloud and architecture expertise,Data Science,Machine Learning,E0-Beginner
+AST-0135,Ira Gupta,Risk Analyst,C2,Build cloud and architecture expertise,Infrastructure,Linux,E1-Intermediate
+AST-0135,Ira Gupta,Risk Analyst,C2,Build cloud and architecture expertise,Cloud,Kubernetes,E1-Intermediate
+AST-0136,Neil Singh,Business Analyst,C3A,Move into people leadership,Cloud,AWS,E0-Beginner
+AST-0136,Neil Singh,Business Analyst,C3A,Move into people leadership,Data Science,Machine Learning,E1-Intermediate
+AST-0136,Neil Singh,Business Analyst,C3A,Move into people leadership,DB,PostgreSQL,E3-Master
+AST-0137,Pooja Rao,Product Analyst,C4,Grow into product management,AI,Prompt Engineering,E3-Master
+AST-0137,Pooja Rao,Product Analyst,C4,Grow into product management,Cloud,Kubernetes,E0-Beginner
+AST-0137,Pooja Rao,Product Analyst,C4,Grow into product management,Data Science,Python,E1-Intermediate
+AST-0138,Aarav Kulkarni,QA Engineer,C5,Become a technical specialist,Infrastructure,Linux,E1-Intermediate
+AST-0138,Aarav Kulkarni,QA Engineer,C5,Become a technical specialist,Cloud,AWS,E0-Beginner
+AST-0138,Aarav Kulkarni,QA Engineer,C5,Become a technical specialist,AI,Generative AI,E2-Professional
+AST-0139,Meera Das,Risk Analyst,C1 Y,Move into people leadership,DB,Oracle,E2-Professional
+AST-0139,Meera Das,Risk Analyst,C1 Y,Move into people leadership,Infrastructure,Terraform,E2-Professional
+AST-0139,Meera Das,Risk Analyst,C1 Y,Move into people leadership,AI,Prompt Engineering,E2-Professional
+AST-0140,Vivaan Sharma,QA Engineer,C1,Grow into product management,Data Science,Machine Learning,E0-Beginner
+AST-0140,Vivaan Sharma,QA Engineer,C1,Grow into product management,Infrastructure,Docker,E3-Master
+AST-0140,Vivaan Sharma,QA Engineer,C1,Grow into product management,Cloud,Kubernetes,E1-Intermediate
+AST-0141,Ira Menon,Software Engineer,C2,Build cloud and architecture expertise,Cloud,GCP,E3-Master
+AST-0141,Ira Menon,Software Engineer,C2,Build cloud and architecture expertise,Infrastructure,Linux,E1-Intermediate
+AST-0141,Ira Menon,Software Engineer,C2,Build cloud and architecture expertise,Data Science,Statistical Modeling,E0-Beginner
+AST-0142,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,DB,Oracle,E3-Master
+AST-0142,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,Data Science,Tableau,E0-Beginner
+AST-0142,Neil Reddy,QA Engineer,C3A,Build cloud and architecture expertise,Cloud,Azure,E2-Professional
+AST-0143,Pooja Verma,Product Analyst,C4,Develop domain expertise,Cloud,Azure,E0-Beginner
+AST-0143,Pooja Verma,Product Analyst,C4,Develop domain expertise,Data Science,Tableau,E2-Professional
+AST-0143,Pooja Verma,Product Analyst,C4,Develop domain expertise,Infrastructure,Linux,E2-Professional
+AST-0144,Aarav Nair,QA Engineer,C5,Move into people leadership,Cloud,Azure,E2-Professional
+AST-0144,Aarav Nair,QA Engineer,C5,Move into people leadership,Infrastructure,Terraform,E2-Professional
+AST-0144,Aarav Nair,QA Engineer,C5,Move into people leadership,Data Science,Python,E3-Master
+AST-0145,Meera Malhotra,Data Analyst,C1 Y,Grow into product management,Cloud,Azure,E2-Professional
+AST-0145,Meera Malhotra,Data Analyst,C1 Y,Grow into product management,DB,SQL Server,E3-Master
+AST-0145,Meera Malhotra,Data Analyst,C1 Y,Grow into product management,AI,NLP,E2-Professional
+AST-0146,Vivaan Mehta,QA Engineer,C1,Grow into product management,AI,Prompt Engineering,E2-Professional
+AST-0146,Vivaan Mehta,QA Engineer,C1,Grow into product management,Infrastructure,CI/CD,E3-Master
+AST-0146,Vivaan Mehta,QA Engineer,C1,Grow into product management,DB,SQL Server,E1-Intermediate
+AST-0147,Ira Bose,Risk Analyst,C2,Move into people leadership,AI,Prompt Engineering,E3-Master
+AST-0147,Ira Bose,Risk Analyst,C2,Move into people leadership,DB,PostgreSQL,E3-Master
+AST-0147,Ira Bose,Risk Analyst,C2,Move into people leadership,Infrastructure,Terraform,E3-Master
+AST-0148,Neil Kapoor,QA Engineer,C3A,Move into people leadership,Infrastructure,Linux,E0-Beginner
+AST-0148,Neil Kapoor,QA Engineer,C3A,Move into people leadership,Data Science,Machine Learning,E0-Beginner
+AST-0148,Neil Kapoor,QA Engineer,C3A,Move into people leadership,AI,Prompt Engineering,E1-Intermediate
+AST-0149,Pooja Chopra,Product Analyst,C4,Transition into data and analytics,AI,NLP,E2-Professional
+AST-0149,Pooja Chopra,Product Analyst,C4,Transition into data and analytics,Cloud,Kubernetes,E1-Intermediate
+AST-0149,Pooja Chopra,Product Analyst,C4,Transition into data and analytics,DB,PostgreSQL,E3-Master
+AST-0150,Aarav Khan,QA Engineer,C5,Move into people leadership,Cloud,Azure,E2-Professional
+AST-0150,Aarav Khan,QA Engineer,C5,Move into people leadership,AI,Generative AI,E3-Master
+AST-0150,Aarav Khan,QA Engineer,C5,Move into people leadership,Infrastructure,Docker,E2-Professional
+AST-0151,Meera Patel,QA Engineer,C1 Y,Become a technical specialist,DB,PostgreSQL,E0-Beginner
+AST-0151,Meera Patel,QA Engineer,C1 Y,Become a technical specialist,AI,Computer Vision,E1-Intermediate
+AST-0151,Meera Patel,QA Engineer,C1 Y,Become a technical specialist,Data Science,Statistical Modeling,E1-Intermediate
+AST-0152,Vivaan Joshi,Data Analyst,C1,Develop domain expertise,Infrastructure,Docker,E2-Professional
+AST-0152,Vivaan Joshi,Data Analyst,C1,Develop domain expertise,Cloud,Azure,E1-Intermediate
+AST-0152,Vivaan Joshi,Data Analyst,C1,Develop domain expertise,Data Science,Statistical Modeling,E1-Intermediate
+AST-0153,Ira Iyer,QA Engineer,C2,Become a technical specialist,DB,Oracle,E1-Intermediate
+AST-0153,Ira Iyer,QA Engineer,C2,Become a technical specialist,Cloud,Azure,E2-Professional
+AST-0153,Ira Iyer,QA Engineer,C2,Become a technical specialist,Infrastructure,Terraform,E1-Intermediate
+AST-0154,Neil Pillai,Product Analyst,C3A,Build cloud and architecture expertise,AI,Computer Vision,E1-Intermediate
+AST-0154,Neil Pillai,Product Analyst,C3A,Build cloud and architecture expertise,Infrastructure,Docker,E0-Beginner
+AST-0154,Neil Pillai,Product Analyst,C3A,Build cloud and architecture expertise,Data Science,Tableau,E1-Intermediate
+AST-0155,Pooja Gupta,Software Engineer,C4,Develop domain expertise,Data Science,Tableau,E3-Master
+AST-0155,Pooja Gupta,Software Engineer,C4,Develop domain expertise,Infrastructure,Docker,E2-Professional
+AST-0155,Pooja Gupta,Software Engineer,C4,Develop domain expertise,DB,MongoDB,E1-Intermediate
+AST-0156,Aarav Singh,QA Engineer,C5,Develop domain expertise,Cloud,GCP,E0-Beginner
+AST-0156,Aarav Singh,QA Engineer,C5,Develop domain expertise,DB,MongoDB,E1-Intermediate
+AST-0156,Aarav Singh,QA Engineer,C5,Develop domain expertise,Data Science,Machine Learning,E0-Beginner
+AST-0157,Meera Rao,Business Analyst,C1 Y,Move into people leadership,Infrastructure,Docker,E2-Professional
+AST-0157,Meera Rao,Business Analyst,C1 Y,Move into people leadership,Data Science,Tableau,E3-Master
+AST-0157,Meera Rao,Business Analyst,C1 Y,Move into people leadership,DB,SQL Server,E0-Beginner
+AST-0158,Vivaan Kulkarni,Risk Analyst,C1,Develop domain expertise,AI,Computer Vision,E0-Beginner
+AST-0158,Vivaan Kulkarni,Risk Analyst,C1,Develop domain expertise,Data Science,Statistical Modeling,E2-Professional
+AST-0158,Vivaan Kulkarni,Risk Analyst,C1,Develop domain expertise,Cloud,Azure,E2-Professional
+AST-0159,Ira Das,QA Engineer,C2,Develop domain expertise,Data Science,Tableau,E1-Intermediate
+AST-0159,Ira Das,QA Engineer,C2,Develop domain expertise,Infrastructure,CI/CD,E3-Master
+AST-0159,Ira Das,QA Engineer,C2,Develop domain expertise,AI,Prompt Engineering,E3-Master
+AST-0160,Neil Sharma,Product Analyst,C3A,Move into people leadership,DB,Oracle,E0-Beginner
+AST-0160,Neil Sharma,Product Analyst,C3A,Move into people leadership,Infrastructure,Linux,E3-Master
+AST-0160,Neil Sharma,Product Analyst,C3A,Move into people leadership,Data Science,Tableau,E0-Beginner
+AST-0161,Pooja Menon,Risk Analyst,C4,Grow into product management,Data Science,Tableau,E2-Professional
+AST-0161,Pooja Menon,Risk Analyst,C4,Grow into product management,DB,MongoDB,E2-Professional
+AST-0161,Pooja Menon,Risk Analyst,C4,Grow into product management,Infrastructure,Linux,E0-Beginner
+AST-0162,Aarav Reddy,Risk Analyst,C5,Develop domain expertise,Cloud,AWS,E3-Master
+AST-0162,Aarav Reddy,Risk Analyst,C5,Develop domain expertise,DB,Oracle,E2-Professional
+AST-0162,Aarav Reddy,Risk Analyst,C5,Develop domain expertise,AI,Computer Vision,E0-Beginner
+AST-0163,Meera Verma,QA Engineer,C1 Y,Grow into product management,Data Science,Tableau,E0-Beginner
+AST-0163,Meera Verma,QA Engineer,C1 Y,Grow into product management,AI,NLP,E0-Beginner
+AST-0163,Meera Verma,QA Engineer,C1 Y,Grow into product management,Cloud,Azure,E2-Professional
+AST-0164,Vivaan Nair,QA Engineer,C1,Become a technical specialist,Cloud,GCP,E3-Master
+AST-0164,Vivaan Nair,QA Engineer,C1,Become a technical specialist,AI,NLP,E1-Intermediate
+AST-0164,Vivaan Nair,QA Engineer,C1,Become a technical specialist,DB,MongoDB,E0-Beginner
+AST-0165,Ira Malhotra,QA Engineer,C2,Become a technical specialist,Infrastructure,Linux,E0-Beginner
+AST-0165,Ira Malhotra,QA Engineer,C2,Become a technical specialist,DB,Oracle,E0-Beginner
+AST-0165,Ira Malhotra,QA Engineer,C2,Become a technical specialist,Cloud,AWS,E3-Master
+AST-0166,Neil Mehta,Risk Analyst,C3A,Become a technical specialist,AI,Prompt Engineering,E3-Master
+AST-0166,Neil Mehta,Risk Analyst,C3A,Become a technical specialist,Data Science,Machine Learning,E0-Beginner
+AST-0166,Neil Mehta,Risk Analyst,C3A,Become a technical specialist,Infrastructure,Docker,E2-Professional
+AST-0167,Pooja Bose,Business Analyst,C4,Develop domain expertise,DB,PostgreSQL,E2-Professional
+AST-0167,Pooja Bose,Business Analyst,C4,Develop domain expertise,Data Science,Statistical Modeling,E2-Professional
+AST-0167,Pooja Bose,Business Analyst,C4,Develop domain expertise,Cloud,GCP,E3-Master
+AST-0168,Aarav Kapoor,Product Analyst,C5,Build cloud and architecture expertise,DB,PostgreSQL,E2-Professional
+AST-0168,Aarav Kapoor,Product Analyst,C5,Build cloud and architecture expertise,Infrastructure,Linux,E3-Master
+AST-0168,Aarav Kapoor,Product Analyst,C5,Build cloud and architecture expertise,AI,Generative AI,E3-Master
+AST-0169,Meera Chopra,Data Analyst,C1 Y,Become a technical specialist,Data Science,Python,E0-Beginner
+AST-0169,Meera Chopra,Data Analyst,C1 Y,Become a technical specialist,Infrastructure,CI/CD,E0-Beginner
+AST-0169,Meera Chopra,Data Analyst,C1 Y,Become a technical specialist,DB,PostgreSQL,E1-Intermediate
+AST-0170,Vivaan Khan,Product Analyst,C1,Transition into data and analytics,DB,MongoDB,E3-Master
+AST-0170,Vivaan Khan,Product Analyst,C1,Transition into data and analytics,Cloud,GCP,E1-Intermediate
+AST-0170,Vivaan Khan,Product Analyst,C1,Transition into data and analytics,Infrastructure,Terraform,E1-Intermediate
+AST-0171,Ira Patel,Software Engineer,C2,Become a technical specialist,DB,MongoDB,E2-Professional
+AST-0171,Ira Patel,Software Engineer,C2,Become a technical specialist,Data Science,Statistical Modeling,E2-Professional
+AST-0171,Ira Patel,Software Engineer,C2,Become a technical specialist,AI,Generative AI,E1-Intermediate
+AST-0172,Neil Joshi,QA Engineer,C3A,Develop domain expertise,Data Science,Python,E1-Intermediate
+AST-0172,Neil Joshi,QA Engineer,C3A,Develop domain expertise,DB,SQL Server,E0-Beginner
+AST-0172,Neil Joshi,QA Engineer,C3A,Develop domain expertise,AI,NLP,E1-Intermediate
+AST-0173,Pooja Iyer,Risk Analyst,C4,Build cloud and architecture expertise,Infrastructure,Linux,E3-Master
+AST-0173,Pooja Iyer,Risk Analyst,C4,Build cloud and architecture expertise,DB,Oracle,E3-Master
+AST-0173,Pooja Iyer,Risk Analyst,C4,Build cloud and architecture expertise,Cloud,GCP,E3-Master
+AST-0174,Aarav Pillai,Data Analyst,C5,Develop domain expertise,Data Science,Statistical Modeling,E3-Master
+AST-0174,Aarav Pillai,Data Analyst,C5,Develop domain expertise,AI,Generative AI,E3-Master
+AST-0174,Aarav Pillai,Data Analyst,C5,Develop domain expertise,Infrastructure,Docker,E3-Master
+AST-0175,Meera Gupta,Product Analyst,C1 Y,Become a technical specialist,Cloud,GCP,E3-Master
+AST-0175,Meera Gupta,Product Analyst,C1 Y,Become a technical specialist,DB,PostgreSQL,E1-Intermediate
+AST-0175,Meera Gupta,Product Analyst,C1 Y,Become a technical specialist,AI,Generative AI,E0-Beginner
+AST-0176,Vivaan Singh,Product Analyst,C1,Move into people leadership,Data Science,Statistical Modeling,E1-Intermediate
+AST-0176,Vivaan Singh,Product Analyst,C1,Move into people leadership,DB,PostgreSQL,E0-Beginner
+AST-0176,Vivaan Singh,Product Analyst,C1,Move into people leadership,Cloud,Kubernetes,E1-Intermediate
+AST-0177,Ira Rao,QA Engineer,C2,Transition into data and analytics,Infrastructure,CI/CD,E2-Professional
+AST-0177,Ira Rao,QA Engineer,C2,Transition into data and analytics,Cloud,Azure,E1-Intermediate
+AST-0177,Ira Rao,QA Engineer,C2,Transition into data and analytics,Data Science,Statistical Modeling,E1-Intermediate
+AST-0178,Neil Kulkarni,Business Analyst,C3A,Build cloud and architecture expertise,Data Science,Python,E3-Master
+AST-0178,Neil Kulkarni,Business Analyst,C3A,Build cloud and architecture expertise,Cloud,AWS,E2-Professional
+AST-0178,Neil Kulkarni,Business Analyst,C3A,Build cloud and architecture expertise,Infrastructure,CI/CD,E2-Professional
+AST-0179,Pooja Das,QA Engineer,C4,Become a technical specialist,AI,NLP,E3-Master
+AST-0179,Pooja Das,QA Engineer,C4,Become a technical specialist,Cloud,GCP,E3-Master
+AST-0179,Pooja Das,QA Engineer,C4,Become a technical specialist,Data Science,Machine Learning,E3-Master
+AST-0180,Aarav Sharma,Data Analyst,C5,Develop domain expertise,DB,MongoDB,E3-Master
+AST-0180,Aarav Sharma,Data Analyst,C5,Develop domain expertise,Infrastructure,Linux,E2-Professional
+AST-0180,Aarav Sharma,Data Analyst,C5,Develop domain expertise,AI,Prompt Engineering,E1-Intermediate
+AST-0181,Meera Menon,Business Analyst,C1 Y,Transition into data and analytics,Cloud,AWS,E0-Beginner
+AST-0181,Meera Menon,Business Analyst,C1 Y,Transition into data and analytics,Data Science,Python,E3-Master
+AST-0181,Meera Menon,Business Analyst,C1 Y,Transition into data and analytics,DB,Oracle,E2-Professional
+AST-0182,Vivaan Reddy,Software Engineer,C1,Build cloud and architecture expertise,Data Science,Machine Learning,E3-Master
+AST-0182,Vivaan Reddy,Software Engineer,C1,Build cloud and architecture expertise,Infrastructure,Terraform,E2-Professional
+AST-0182,Vivaan Reddy,Software Engineer,C1,Build cloud and architecture expertise,Cloud,AWS,E2-Professional
+AST-0183,Ira Verma,Risk Analyst,C2,Develop domain expertise,Infrastructure,CI/CD,E1-Intermediate
+AST-0183,Ira Verma,Risk Analyst,C2,Develop domain expertise,Data Science,Statistical Modeling,E0-Beginner
+AST-0183,Ira Verma,Risk Analyst,C2,Develop domain expertise,Cloud,AWS,E1-Intermediate
+AST-0184,Neil Nair,Data Analyst,C3A,Move into people leadership,DB,SQL Server,E3-Master
+AST-0184,Neil Nair,Data Analyst,C3A,Move into people leadership,Cloud,GCP,E2-Professional
+AST-0184,Neil Nair,Data Analyst,C3A,Move into people leadership,AI,NLP,E3-Master
+AST-0185,Pooja Malhotra,QA Engineer,C4,Move into people leadership,AI,Generative AI,E3-Master
+AST-0185,Pooja Malhotra,QA Engineer,C4,Move into people leadership,Infrastructure,CI/CD,E3-Master
+AST-0185,Pooja Malhotra,QA Engineer,C4,Move into people leadership,Data Science,Machine Learning,E0-Beginner
+AST-0186,Aarav Mehta,Business Analyst,C5,Move into people leadership,Cloud,Kubernetes,E0-Beginner
+AST-0186,Aarav Mehta,Business Analyst,C5,Move into people leadership,Data Science,Machine Learning,E0-Beginner
+AST-0186,Aarav Mehta,Business Analyst,C5,Move into people leadership,Infrastructure,Docker,E3-Master
+AST-0187,Meera Bose,Data Analyst,C1 Y,Grow into product management,DB,SQL Server,E2-Professional
+AST-0187,Meera Bose,Data Analyst,C1 Y,Grow into product management,AI,NLP,E3-Master
+AST-0187,Meera Bose,Data Analyst,C1 Y,Grow into product management,Infrastructure,CI/CD,E3-Master
+AST-0188,Vivaan Kapoor,Business Analyst,C1,Transition into data and analytics,DB,MongoDB,E2-Professional
+AST-0188,Vivaan Kapoor,Business Analyst,C1,Transition into data and analytics,Data Science,Python,E0-Beginner
+AST-0188,Vivaan Kapoor,Business Analyst,C1,Transition into data and analytics,AI,Prompt Engineering,E0-Beginner
+AST-0189,Ira Chopra,Software Engineer,C2,Grow into product management,Data Science,Python,E0-Beginner
+AST-0189,Ira Chopra,Software Engineer,C2,Grow into product management,AI,Computer Vision,E1-Intermediate
+AST-0189,Ira Chopra,Software Engineer,C2,Grow into product management,Infrastructure,Docker,E3-Master
+AST-0190,Neil Khan,Risk Analyst,C3A,Move into people leadership,Data Science,Machine Learning,E0-Beginner
+AST-0190,Neil Khan,Risk Analyst,C3A,Move into people leadership,AI,NLP,E1-Intermediate
+AST-0190,Neil Khan,Risk Analyst,C3A,Move into people leadership,DB,PostgreSQL,E2-Professional
+AST-0191,Pooja Patel,Product Analyst,C4,Grow into product management,AI,Prompt Engineering,E0-Beginner
+AST-0191,Pooja Patel,Product Analyst,C4,Grow into product management,Infrastructure,CI/CD,E0-Beginner
+AST-0191,Pooja Patel,Product Analyst,C4,Grow into product management,DB,Oracle,E1-Intermediate
+AST-0192,Aarav Joshi,Product Analyst,C5,Move into people leadership,AI,Prompt Engineering,E1-Intermediate
+AST-0192,Aarav Joshi,Product Analyst,C5,Move into people leadership,Infrastructure,Docker,E0-Beginner
+AST-0192,Aarav Joshi,Product Analyst,C5,Move into people leadership,Data Science,Statistical Modeling,E3-Master
+AST-0193,Meera Iyer,Risk Analyst,C1 Y,Move into people leadership,AI,Prompt Engineering,E3-Master
+AST-0193,Meera Iyer,Risk Analyst,C1 Y,Move into people leadership,Cloud,AWS,E2-Professional
+AST-0193,Meera Iyer,Risk Analyst,C1 Y,Move into people leadership,Infrastructure,Linux,E0-Beginner
+AST-0194,Vivaan Pillai,Risk Analyst,C1,Build cloud and architecture expertise,Cloud,Kubernetes,E0-Beginner
+AST-0194,Vivaan Pillai,Risk Analyst,C1,Build cloud and architecture expertise,Data Science,Statistical Modeling,E1-Intermediate
+AST-0194,Vivaan Pillai,Risk Analyst,C1,Build cloud and architecture expertise,AI,Computer Vision,E2-Professional
+AST-0195,Ira Gupta,Software Engineer,C2,Move into people leadership,Data Science,Machine Learning,E1-Intermediate
+AST-0195,Ira Gupta,Software Engineer,C2,Move into people leadership,Cloud,Azure,E1-Intermediate
+AST-0195,Ira Gupta,Software Engineer,C2,Move into people leadership,DB,Oracle,E0-Beginner
+AST-0196,Neil Singh,Product Analyst,C3A,Become a technical specialist,AI,Generative AI,E1-Intermediate
+AST-0196,Neil Singh,Product Analyst,C3A,Become a technical specialist,Infrastructure,CI/CD,E1-Intermediate
+AST-0196,Neil Singh,Product Analyst,C3A,Become a technical specialist,Data Science,Machine Learning,E0-Beginner
+AST-0197,Pooja Rao,QA Engineer,C4,Become a technical specialist,Cloud,AWS,E0-Beginner
+AST-0197,Pooja Rao,QA Engineer,C4,Become a technical specialist,Data Science,Tableau,E1-Intermediate
+AST-0197,Pooja Rao,QA Engineer,C4,Become a technical specialist,Infrastructure,Docker,E3-Master
+AST-0198,Aarav Kulkarni,Data Analyst,C5,Grow into product management,Cloud,Azure,E3-Master
+AST-0198,Aarav Kulkarni,Data Analyst,C5,Grow into product management,Infrastructure,Docker,E2-Professional
+AST-0198,Aarav Kulkarni,Data Analyst,C5,Grow into product management,Data Science,Tableau,E1-Intermediate
+AST-0199,Meera Das,QA Engineer,C1 Y,Build cloud and architecture expertise,DB,MongoDB,E1-Intermediate
+AST-0199,Meera Das,QA Engineer,C1 Y,Build cloud and architecture expertise,Infrastructure,Docker,E2-Professional
+AST-0199,Meera Das,QA Engineer,C1 Y,Build cloud and architecture expertise,Data Science,Python,E2-Professional
+AST-0200,Vivaan Sharma,Software Engineer,C1,Develop domain expertise,DB,PostgreSQL,E3-Master
+AST-0200,Vivaan Sharma,Software Engineer,C1,Develop domain expertise,Data Science,Tableau,E2-Professional
+AST-0200,Vivaan Sharma,Software Engineer,C1,Develop domain expertise,AI,Prompt Engineering,E3-Master
